@@ -1,0 +1,10 @@
+{
+  "local_parameters": ["eta", "chi", "ell_um"],
+  "bounds": {"eta": [0.25, 0.98], "chi": [0.05, 1.0], "ell_um": [10.0, 160.0], "kappa": [1.0, 3.0]},
+  "shared_parameter": "kappa",
+  "shared_kappa_for_checks": 1.65,
+  "shared_kappa_status": "engineering_seed_not_fitted",
+  "surface_radius_um": 40.0,
+  "volume_scan_radius_um": 40.0,
+  "source_cutoff_over_ell": 5.0
+}

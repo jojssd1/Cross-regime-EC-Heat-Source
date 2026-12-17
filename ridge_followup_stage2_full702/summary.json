@@ -1,0 +1,209 @@
+{
+  "total": 702,
+  "sources": {
+    "pilot54": 54,
+    "new": 628,
+    "boundary": 20
+  },
+  "status": {
+    "complete": 666,
+    "failed": 36
+  },
+  "failures": {
+    "thermal simulation invalid: enthalpy_above_table": 36
+  },
+  "gpu_solver_s": 923.9035170935094,
+  "wall_s": 943.6693775998428,
+  "groups": [
+    {
+      "case_id": "P150_V2000",
+      "modes": {
+        "OFF": {
+          "status": {
+            "complete": 117
+          },
+          "pass_geom": 26
+        },
+        "ON": {
+          "status": {
+            "complete": 117
+          },
+          "pass_geom": 35
+        }
+      },
+      "comparable": [
+        {
+          "chi": 0.1381,
+          "eta_on": 0.5049,
+          "eta_off": 0.4849,
+          "bracketed_both": true
+        },
+        {
+          "chi": 0.1631,
+          "eta_on": 0.5049,
+          "eta_off": 0.4849,
+          "bracketed_both": true
+        },
+        {
+          "chi": 0.1881,
+          "eta_on": 0.5049,
+          "eta_off": 0.4849,
+          "bracketed_both": true
+        },
+        {
+          "chi": 0.2131,
+          "eta_on": 0.5049,
+          "eta_off": 0.4849,
+          "bracketed_both": true
+        },
+        {
+          "chi": 0.2381,
+          "eta_on": 0.5249,
+          "eta_off": 0.4849,
+          "bracketed_both": true
+        },
+        {
+          "chi": 0.2631,
+          "eta_on": 0.5249,
+          "eta_off": 0.4849,
+          "bracketed_both": true
+        },
+        {
+          "chi": 0.2881,
+          "eta_on": 0.5249,
+          "eta_off": 0.4649,
+          "bracketed_both": true
+        },
+        {
+          "chi": 0.3131,
+          "eta_on": 0.5449,
+          "eta_off": 0.4649,
+          "bracketed_both": true
+        },
+        {
+          "chi": 0.3381,
+          "eta_on": 0.5449,
+          "eta_off": 0.4649,
+          "bracketed_both": true
+        }
+      ]
+    },
+    {
+      "case_id": "P300_V2300",
+      "modes": {
+        "OFF": {
+          "status": {
+            "complete": 81,
+            "failed": 36
+          },
+          "pass_geom": 7
+        },
+        "ON": {
+          "status": {
+            "complete": 117
+          },
+          "pass_geom": 50
+        }
+      },
+      "comparable": [
+        {
+          "chi": 0.12145,
+          "eta_on": 0.51195,
+          "eta_off": 0.45195,
+          "bracketed_both": true
+        },
+        {
+          "chi": 0.14645,
+          "eta_on": 0.53195,
+          "eta_off": 0.45195,
+          "bracketed_both": true
+        },
+        {
+          "chi": 0.17145,
+          "eta_on": 0.53195,
+          "eta_off": 0.45195,
+          "bracketed_both": true
+        },
+        {
+          "chi": 0.19645,
+          "eta_on": 0.55195,
+          "eta_off": 0.45195,
+          "bracketed_both": true
+        }
+      ]
+    },
+    {
+      "case_id": "P50_V1700",
+      "modes": {
+        "OFF": {
+          "status": {
+            "complete": 117
+          },
+          "pass_geom": 14
+        },
+        "ON": {
+          "status": {
+            "complete": 117
+          },
+          "pass_geom": 16
+        }
+      },
+      "comparable": [
+        {
+          "chi": 0.29486,
+          "eta_on": 0.3239,
+          "eta_off": 0.3239,
+          "bracketed_both": true
+        },
+        {
+          "chi": 0.31986,
+          "eta_on": 0.3239,
+          "eta_off": 0.3239,
+          "bracketed_both": true
+        },
+        {
+          "chi": 0.34486,
+          "eta_on": 0.3239,
+          "eta_off": 0.3239,
+          "bracketed_both": true
+        },
+        {
+          "chi": 0.36986,
+          "eta_on": 0.3239,
+          "eta_off": 0.3239,
+          "bracketed_both": true
+        },
+        {
+          "chi": 0.39486,
+          "eta_on": 0.3239,
+          "eta_off": 0.3239,
+          "bracketed_both": true
+        },
+        {
+          "chi": 0.41986,
+          "eta_on": 0.3239,
+          "eta_off": 0.3239,
+          "bracketed_both": true
+        },
+        {
+          "chi": 0.44486,
+          "eta_on": 0.3239,
+          "eta_off": 0.3239,
+          "bracketed_both": true
+        },
+        {
+          "chi": 0.46986,
+          "eta_on": 0.3239,
+          "eta_off": 0.3239,
+          "bracketed_both": true
+        },
+        {
+          "chi": 0.49486,
+          "eta_on": 0.3239,
+          "eta_off": 0.3239,
+          "bracketed_both": true
+        }
+      ]
+    }
+  ]
+}

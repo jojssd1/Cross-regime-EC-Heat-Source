@@ -1,0 +1,82 @@
+{
+  "numerics": {
+    "configuration_id": "geometry_checked_5um_1us_8substeps_20261117",
+    "status": "qualified_for_three_representative_training_seeds",
+    "material_profile": "tc4_production_8000K_20261117",
+    "grid_um": 5.0,
+    "domain_um": [
+      1400.0,
+      200.0,
+      800.0
+    ],
+    "half_y": true,
+    "start_x_um": 200.0,
+    "section_distances_um": [
+      505.0,
+      605.0,
+      705.0
+    ],
+    "scan_length_um": 1000.0,
+    "dt_us": 1.0,
+    "substeps": 8,
+    "dtype": "float32",
+    "temperature_diagnostics": true,
+    "energy_diagnostics": false,
+    "qualification_cases": [
+      "P50_V2000",
+      "P200_V1700",
+      "P500_V2600"
+    ],
+    "shared_kappa_in_checks": 1.65,
+    "qualification_scope": "Three PV-only seed cases; not a guarantee for all candidate parameters",
+    "qualification_report": "pure-final/stage14_geometry_readiness/report.html",
+    "geometry_acceptance_gates": {
+      "W_relative_max": 0.03,
+      "D_relative_max": 0.03,
+      "W_absolute_max_um": 2.0,
+      "D_absolute_max_um": 2.0,
+      "contour_halfwidth_rms_max_um": 2.0,
+      "rule": "All five conditions must pass on every section of every case; reference is the refined result; tolerance is an engineering choice, not a literature standard."
+    }
+  },
+  "evaporation": true,
+  "material": {
+    "profile_id": "tc4_production_8000K_20261117",
+    "thermal_card": "tc4_lpbf_thermal_extrapolated_8000K.json",
+    "thermal_card_sha256": "a5cecc0b322fac10e57021e8b32bfda50ac6bd190bce7e7cfdda58445ad14969",
+    "evaporation_card": "tc4_evaporation_extrapolated_8000K.json",
+    "evaporation_card_sha256": "251eb226ff4a8a8c0174c6f0d61068c66a6806582ea1ce55193228adffd70e06",
+    "evaporation_branch": "janaf_nasa",
+    "T_sub_K": 300.0,
+    "enthalpy_temperature_range_K": [
+      250.0,
+      8000.0
+    ],
+    "diagnostic_guard_start_K": 6000.0,
+    "diagnostic_guard_limit_K": 8000.0,
+    "card_values_modified": false,
+    "user_authorized_production_activation": true,
+    "physical_validation_to8000K_established": false,
+    "preprocessing_reference": {
+      "criterion": "solidus",
+      "T_solidus_K": 1878.15,
+      "T_sub_K": 300.0,
+      "rho_ref_kg_m3": 4405.0,
+      "cp_ref_J_kg_K": 787.826,
+      "k_ref_W_m_K": 23.241000000000003,
+      "alpha_ref_m2_s": 6.69697362519936e-06,
+      "reference_property_temperature_K": 1878.15,
+      "conductivity_convention": "same as TC4Material: (2*k_xy+k_z)/3",
+      "h_solidus_J_m3": 4680843904.452137,
+      "enthalpy_definition": "rho_ref * integral from T_sub to T_solidus of cp(T) dT; exact piecewise-linear integral",
+      "full_fusion_latent_heat_added": false,
+      "r0_m": 4e-05,
+      "radius_convention": "1/e^2 intensity radius as used by the accepted heat-source kernel"
+    },
+    "historical_reference_path": "pure-final/stage2_presolver_preprocessing/reference/material_reference.json",
+    "user_archive_sha256": "f84b4352db736b72366b25c6ea075ada62ef62289c4d77d17f7953037ff0ee83",
+    "thermal_card_path": ".\\Solver_runner\\Solver\\data\\tc4_lpbf_thermal_extrapolated_8000K.json",
+    "evaporation_card_path": ".\\Solver_runner\\Solver\\data\\tc4_evaporation_extrapolated_8000K.json"
+  },
+  "solver": ".\\Solver_runner\\Solver\\warp_solver.py"
+}

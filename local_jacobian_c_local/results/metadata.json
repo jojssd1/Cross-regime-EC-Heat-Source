@@ -1,0 +1,434 @@
+{
+  "selected": [
+    {
+      "case_id": "P100_V3500",
+      "folder": "cal_train47",
+      "split": "Train-47",
+      "target": {
+        "P_W": 100.0,
+        "V_mm_s": 3500.0,
+        "W_um": 52.049,
+        "D_um": 14.0627,
+        "p": 1.6561,
+        "q": 0.8091
+      },
+      "D_over_W": 0.27018194393744355,
+      "regime": "conduction"
+    },
+    {
+      "case_id": "P100_V2600",
+      "folder": "cal_train47",
+      "split": "Train-47",
+      "target": {
+        "P_W": 100.0,
+        "V_mm_s": 2600.0,
+        "W_um": 60.24,
+        "D_um": 18.85,
+        "p": 1.906,
+        "q": 0.65
+      },
+      "D_over_W": 0.31291500664010624,
+      "regime": "conduction"
+    },
+    {
+      "case_id": "P50_V1700",
+      "folder": "cal_train47",
+      "split": "Train-47",
+      "target": {
+        "P_W": 50.0,
+        "V_mm_s": 1700.0,
+        "W_um": 50.14,
+        "D_um": 17.55,
+        "p": 1.887,
+        "q": 0.693
+      },
+      "D_over_W": 0.3500199441563622,
+      "regime": "conduction"
+    },
+    {
+      "case_id": "P50_V1400",
+      "folder": "cal_train47",
+      "split": "Train-47",
+      "target": {
+        "P_W": 50.0,
+        "V_mm_s": 1400.0,
+        "W_um": 57.36,
+        "D_um": 20.75,
+        "p": 2.055,
+        "q": 0.799
+      },
+      "D_over_W": 0.36175034867503486,
+      "regime": "conduction"
+    },
+    {
+      "case_id": "P50_V1100",
+      "folder": "cal_train47",
+      "split": "Train-47",
+      "target": {
+        "P_W": 50.0,
+        "V_mm_s": 1100.0,
+        "W_um": 59.8,
+        "D_um": 22.38,
+        "p": 1.825,
+        "q": 0.625
+      },
+      "D_over_W": 0.374247491638796,
+      "regime": "conduction"
+    },
+    {
+      "case_id": "P200_V2900",
+      "folder": "cal_val12",
+      "split": "Val-12",
+      "target": {
+        "P_W": 200.0,
+        "V_mm_s": 2900.0,
+        "W_um": 90.8,
+        "D_um": 37.0,
+        "p": 1.612,
+        "q": 0.485
+      },
+      "D_over_W": 0.40748898678414097,
+      "regime": "conduction"
+    },
+    {
+      "case_id": "P250_V3200",
+      "folder": "cal_train47",
+      "split": "Train-47",
+      "target": {
+        "P_W": 250.0,
+        "V_mm_s": 3200.0,
+        "W_um": 94.95,
+        "D_um": 41.84,
+        "p": 2.364,
+        "q": 0.857
+      },
+      "D_over_W": 0.4406529752501317,
+      "regime": "conduction"
+    },
+    {
+      "case_id": "P150_V2000",
+      "folder": "cal_train47",
+      "split": "Train-47",
+      "target": {
+        "P_W": 150.0,
+        "V_mm_s": 2000.0,
+        "W_um": 88.874,
+        "D_um": 41.3826,
+        "p": 1.9213,
+        "q": 0.5435
+      },
+      "D_over_W": 0.46563224340076964,
+      "regime": "conduction"
+    },
+    {
+      "case_id": "P150_V1700",
+      "folder": "cal_val12",
+      "split": "Val-12",
+      "target": {
+        "P_W": 150.0,
+        "V_mm_s": 1700.0,
+        "W_um": 91.102,
+        "D_um": 46.487,
+        "p": 2.4799,
+        "q": 0.6407
+      },
+      "D_over_W": 0.5102741981515224,
+      "regime": "transition"
+    },
+    {
+      "case_id": "P400_V3500",
+      "folder": "cal_train47",
+      "split": "Train-47",
+      "target": {
+        "P_W": 400.0,
+        "V_mm_s": 3500.0,
+        "W_um": 105.356,
+        "D_um": 55.2351,
+        "p": 1.8639,
+        "q": 0.7002
+      },
+      "D_over_W": 0.5242710429401268,
+      "regime": "transition"
+    },
+    {
+      "case_id": "P300_V2600",
+      "folder": "cal_train47",
+      "split": "Train-47",
+      "target": {
+        "P_W": 300.0,
+        "V_mm_s": 2600.0,
+        "W_um": 102.04,
+        "D_um": 58.68,
+        "p": 2.048,
+        "q": 0.684
+      },
+      "D_over_W": 0.5750686005488044,
+      "regime": "transition"
+    },
+    {
+      "case_id": "P500_V3500",
+      "folder": "cal_train47",
+      "split": "Train-47",
+      "target": {
+        "P_W": 500.0,
+        "V_mm_s": 3500.0,
+        "W_um": 118.836,
+        "D_um": 72.782,
+        "p": 2.0695,
+        "q": 0.7381
+      },
+      "D_over_W": 0.612457504459928,
+      "regime": "transition"
+    },
+    {
+      "case_id": "P300_V2300",
+      "folder": "cal_train47",
+      "split": "Train-47",
+      "target": {
+        "P_W": 300.0,
+        "V_mm_s": 2300.0,
+        "W_um": 101.582,
+        "D_um": 65.5333,
+        "p": 1.4148,
+        "q": 0.3472
+      },
+      "D_over_W": 0.6451270894449804,
+      "regime": "transition"
+    },
+    {
+      "case_id": "P250_V2000",
+      "folder": "cal_train47",
+      "split": "Train-47",
+      "target": {
+        "P_W": 250.0,
+        "V_mm_s": 2000.0,
+        "W_um": 99.49,
+        "D_um": 66.69,
+        "p": 2.029,
+        "q": 0.735
+      },
+      "D_over_W": 0.6703186249874359,
+      "regime": "transition"
+    },
+    {
+      "case_id": "P500_V3200",
+      "folder": "cal_train47",
+      "split": "Train-47",
+      "target": {
+        "P_W": 500.0,
+        "V_mm_s": 3200.0,
+        "W_um": 121.91,
+        "D_um": 83.45,
+        "p": 2.505,
+        "q": 0.927
+      },
+      "D_over_W": 0.6845213682224592,
+      "regime": "transition"
+    },
+    {
+      "case_id": "P200_V1400",
+      "folder": "cal_train47",
+      "split": "Train-47",
+      "target": {
+        "P_W": 200.0,
+        "V_mm_s": 1400.0,
+        "W_um": 103.784,
+        "D_um": 77.3226,
+        "p": 2.046,
+        "q": 0.4555
+      },
+      "D_over_W": 0.745033916596007,
+      "regime": "transition"
+    },
+    {
+      "case_id": "P500_V2900",
+      "folder": "cal_train47",
+      "split": "Train-47",
+      "target": {
+        "P_W": 500.0,
+        "V_mm_s": 2900.0,
+        "W_um": 123.982,
+        "D_um": 98.6637,
+        "p": 1.8839,
+        "q": 0.6795
+      },
+      "D_over_W": 0.7957905179784163,
+      "regime": "transition"
+    },
+    {
+      "case_id": "P200_V1100",
+      "folder": "cal_val12",
+      "split": "Val-12",
+      "target": {
+        "P_W": 200.0,
+        "V_mm_s": 1100.0,
+        "W_um": 112.59,
+        "D_um": 95.4565,
+        "p": 1.8252,
+        "q": 0.4772
+      },
+      "D_over_W": 0.8478239630517809,
+      "regime": "transition"
+    },
+    {
+      "case_id": "P400_V2300",
+      "folder": "cal_train47",
+      "split": "Train-47",
+      "target": {
+        "P_W": 400.0,
+        "V_mm_s": 2300.0,
+        "W_um": 109.002,
+        "D_um": 95.8876,
+        "p": 1.4695,
+        "q": 0.3685
+      },
+      "D_over_W": 0.8796866112548395,
+      "regime": "transition"
+    },
+    {
+      "case_id": "P200_V800",
+      "folder": "cal_train47",
+      "split": "Train-47",
+      "target": {
+        "P_W": 200.0,
+        "V_mm_s": 800.0,
+        "W_um": 138.18,
+        "D_um": 126.35,
+        "p": 2.489,
+        "q": 0.744
+      },
+      "D_over_W": 0.9143870314083079,
+      "regime": "transition"
+    }
+  ],
+  "excluded": [
+    {
+      "case_id": "P250_V1100",
+      "folder": "cal_train47",
+      "split": "Train-47",
+      "target": {
+        "P_W": 250.0,
+        "V_mm_s": 1100.0,
+        "W_um": 125.87,
+        "D_um": 127.74,
+        "p": 2.419,
+        "q": 0.786
+      },
+      "D_over_W": 1.0148565980773814,
+      "regime": "outside_transition_window"
+    }
+  ],
+  "development_range": [
+    0.27018194393744355,
+    1.0148565980773814
+  ],
+  "eligible_range": [
+    0.27018194393744355,
+    0.9143870314083079
+  ],
+  "sample_range": [
+    0.27018194393744355,
+    0.9143870314083079
+  ],
+  "weights": [
+    20.0,
+    20.0,
+    10.0,
+    10.0,
+    10.0,
+    10.0
+  ],
+  "parameters": [
+    "eta",
+    "chi",
+    "H_um",
+    "kappa_v"
+  ],
+  "observations": [
+    "W/Wexp",
+    "D/Dexp",
+    "r25",
+    "r50",
+    "r75",
+    "r90"
+  ],
+  "numerics": {
+    "configuration_id": "geometry_checked_5um_1us_8substeps_20261117",
+    "status": "qualified_for_three_representative_training_seeds",
+    "material_profile": "tc4_production_8000K_20261117",
+    "grid_um": 5.0,
+    "domain_um": [
+      1400.0,
+      200.0,
+      800.0
+    ],
+    "half_y": true,
+    "start_x_um": 200.0,
+    "section_distances_um": [
+      505.0,
+      605.0,
+      705.0
+    ],
+    "scan_length_um": 1000.0,
+    "dt_us": 1.0,
+    "substeps": 8,
+    "dtype": "float32",
+    "temperature_diagnostics": true,
+    "energy_diagnostics": false,
+    "qualification_cases": [
+      "P50_V2000",
+      "P200_V1700",
+      "P500_V2600"
+    ],
+    "shared_kappa_in_checks": 1.65,
+    "qualification_scope": "Three PV-only seed cases; not a guarantee for all candidate parameters",
+    "qualification_report": "pure-final/stage14_geometry_readiness/report.html",
+    "geometry_acceptance_gates": {
+      "W_relative_max": 0.03,
+      "D_relative_max": 0.03,
+      "W_absolute_max_um": 2.0,
+      "D_absolute_max_um": 2.0,
+      "contour_halfwidth_rms_max_um": 2.0,
+      "rule": "All five conditions must pass on every section of every case; reference is the refined result; tolerance is an engineering choice, not a literature standard."
+    }
+  },
+  "material": {
+    "profile_id": "tc4_production_8000K_20261117",
+    "thermal_card": "tc4_lpbf_thermal_extrapolated_8000K.json",
+    "thermal_card_sha256": "a5cecc0b322fac10e57021e8b32bfda50ac6bd190bce7e7cfdda58445ad14969",
+    "evaporation_card": "tc4_evaporation_extrapolated_8000K.json",
+    "evaporation_card_sha256": "251eb226ff4a8a8c0174c6f0d61068c66a6806582ea1ce55193228adffd70e06",
+    "evaporation_branch": "janaf_nasa",
+    "T_sub_K": 300.0,
+    "enthalpy_temperature_range_K": [
+      250.0,
+      8000.0
+    ],
+    "diagnostic_guard_start_K": 6000.0,
+    "diagnostic_guard_limit_K": 8000.0,
+    "card_values_modified": false,
+    "user_authorized_production_activation": true,
+    "physical_validation_to8000K_established": false,
+    "preprocessing_reference": {
+      "criterion": "solidus",
+      "T_solidus_K": 1878.15,
+      "T_sub_K": 300.0,
+      "rho_ref_kg_m3": 4405.0,
+      "cp_ref_J_kg_K": 787.826,
+      "k_ref_W_m_K": 23.241000000000003,
+      "alpha_ref_m2_s": 6.69697362519936e-06,
+      "reference_property_temperature_K": 1878.15,
+      "conductivity_convention": "same as TC4Material: (2*k_xy+k_z)/3",
+      "h_solidus_J_m3": 4680843904.452137,
+      "enthalpy_definition": "rho_ref * integral from T_sub to T_solidus of cp(T) dT; exact piecewise-linear integral",
+      "full_fusion_latent_heat_added": false,
+      "r0_m": 4e-05,
+      "radius_convention": "1/e^2 intensity radius as used by the accepted heat-source kernel"
+    },
+    "historical_reference_path": "pure-final/stage2_presolver_preprocessing/reference/material_reference.json",
+    "user_archive_sha256": "f84b4352db736b72366b25c6ea075ada62ef62289c4d77d17f7953037ff0ee83",
+    "thermal_card_path": ".\\Solver_runner\\Solver\\data\\tc4_lpbf_thermal_extrapolated_8000K.json",
+    "evaporation_card_path": ".\\Solver_runner\\Solver\\data\\tc4_evaporation_extrapolated_8000K.json"
+  },
+  "audit": "base only"
+}

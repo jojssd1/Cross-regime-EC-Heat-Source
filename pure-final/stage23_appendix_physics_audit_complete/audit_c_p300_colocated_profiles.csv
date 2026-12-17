@@ -1,0 +1,5 @@
+﻿case_id,variant,errW_pct,errD_pct,errProf_pct,global_T_cell_K,global_T_surf_K,global_inversion_K,colocated_face_T_K,colocated_sub_max_T_K,colocated_sub_depth_um,colocated_inversion_K
+P300_V1700,Stage21_raw,2.36,-2.32,5.65,5861.5,5597.9,263.5,5585.0,5842.5,7.5,257.5
+P300_V1700,Stage22_M2_aligned,2.26,0.92,2.78,5125.8,5001.4,124.5,4989.4,5110.0,7.5,120.7
+P300_V2300,Stage21_raw,-1.46,-2.14,3.11,5798.8,5551.3,247.5,5537.4,5779.1,7.5,241.7
+P300_V2300,Stage22_M2_aligned,-0.23,1.02,1.79,5242.1,5337.4,-95.3,5323.6,5227.9,2.5,-95.8

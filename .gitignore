@@ -1,0 +1,15 @@
+__pycache__/
+.pytest_cache/
+*.pyc
+*.zip
+*.log
+.env*
+*.pem
+*.key
+reference_contact.png
+reference_v2.png
+AGENT_INSTRUCTIONS.md
+Solver_runner/Solver/verify_parity.py
+Figure2_Nature_Package/
+runs/
+!data-pure/*/inputs.zip

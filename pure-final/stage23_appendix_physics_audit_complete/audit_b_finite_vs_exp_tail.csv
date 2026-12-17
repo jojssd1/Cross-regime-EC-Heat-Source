@@ -1,0 +1,4 @@
+﻿case_id,chi,vol_channel_share_pct,H_taper_um,H_exp_5ell_um,taper_D_um,exp_D_um,taper_errProf_pct,exp_errProf_pct,taper_vol_leak_below_D_pct,exp_vol_leak_below_D_pct,taper_vol_leak_below_H_pct,exp_vol_leak_below_H_pct,taper_T_D_plus_50um_K,exp_T_D_plus_50um_K,taper_T_D_plus_100um_K,exp_T_D_plus_100um_K,taper_haz_grad_100_K_um,exp_haz_grad_100_K_um
+P150_V2900,0.8908,10.9,60.51,86.44,27.4,27.0,6.29,7.07,22.16,20.44,0.0,2.36,509.6,407.2,304.6,301.2,15.74,15.77
+P200_V1700,0.3602,64.0,81.47,116.39,66.98,63.85,3.44,7.83,1.33,5.8,0.0,2.36,670.2,712.8,329.6,345.4,15.49,15.33
+P500_V2600,0.05,95.0,191.96,274.23,107.56,87.75,6.11,20.93,12.82,19.65,0.0,2.36,898.0,1061.3,375.3,625.0,15.03,12.53

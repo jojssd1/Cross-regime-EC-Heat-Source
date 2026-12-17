@@ -1,0 +1,54 @@
+{
+  "purpose": "Accepted fixed membership for absorptivity-axis model definition; no new fitting or thermal solves.",
+  "source_directory": ".\\pure-3\\stage1_experimental_manifold\\safe_split_v2\\splits",
+  "created_at_utc": "2026-11-15T09:23:23.373536+00:00",
+  "canonical_geometry_sha256": "04583719858a5069767a9f535eefb8d86fdeccdf08aa878c15a8b04fa123b879",
+  "split_counts": {
+    "inner_fit": 47,
+    "inner_selection": 12,
+    "outer_later_validation": 14
+  },
+  "membership_resampled": false,
+  "geometry_values_changed": false,
+  "old_models_or_results_copied": false,
+  "validation_history": "The 14 target geometries were previously inspected in a rejected diagnostic. This stage preserves the approved split and does not claim untouched historical blinding.",
+  "files": [
+    {
+      "file": "train_59_targets.csv",
+      "rows": 59,
+      "sha256": "e79093792ada6521be75e60fa4c61a46be7418113b766a34d9c2354676a7579a"
+    },
+    {
+      "file": "validation_14_targets.csv",
+      "rows": 14,
+      "sha256": "474c9f3ef9329d3e2b193b50f01cc57653b91106ef39d8117e0a09737944f53a"
+    },
+    {
+      "file": "inner_train_47.csv",
+      "rows": 47,
+      "sha256": "9488249528a696868856383958795cf607a8e6d97a14b3184b0a074daf735d10"
+    },
+    {
+      "file": "inner_validation_12.csv",
+      "rows": 12,
+      "sha256": "0f6c4a2ebbde272bb6c6964ec156e168ea02625f81a9a40f65a16e91b5c0d478"
+    },
+    {
+      "file": "membership_59.csv",
+      "rows": 59,
+      "sha256": "ca2a32777357344f00cbd9a532e455f436f0d63eaeece8f8fcd91ba9e118f8f3"
+    },
+    {
+      "file": "membership_73.csv",
+      "rows": 73,
+      "sha256": "6cf6fa73bb6d134379b547d57df6a34b77d1c4506a9f61b95c9a26e2254e0ecc"
+    }
+  ],
+  "verification": {
+    "unique_and_complete": true,
+    "disjoint_levels": true,
+    "source_byte_identical": true,
+    "geometry_string_match": true
+  },
+  "elapsed_seconds": 0.012474699993617833
+}

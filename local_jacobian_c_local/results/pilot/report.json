@@ -1,0 +1,222 @@
+{
+  "n_trials": 27,
+  "trial_status": {
+    "complete": 27
+  },
+  "solver_seconds": 321.8307441994548,
+  "trial_wall_seconds": 322.7698630988598,
+  "group_stats": [
+    {
+      "group": "conduction",
+      "metric": "c_local_2D",
+      "total": 2,
+      "valid": 2,
+      "Q1": 0.05303570315550128,
+      "median": 0.17023076193340925,
+      "Q3": 0.2874258207113172,
+      "IQR": 0.23439011755581596
+    },
+    {
+      "group": "conduction",
+      "metric": "c_local_4D",
+      "total": 2,
+      "valid": 2,
+      "Q1": 0.07012974196456034,
+      "median": 0.2916565104332426,
+      "Q3": 0.5131832789019248,
+      "IQR": 0.4430535369373645
+    },
+    {
+      "group": "conduction",
+      "metric": "s_2D",
+      "total": 2,
+      "valid": 2,
+      "Q1": 0.04355599775562462,
+      "median": 0.1073799319604202,
+      "Q3": 0.17120386616521577,
+      "IQR": 0.12764786840959114
+    },
+    {
+      "group": "conduction",
+      "metric": "s_4D",
+      "total": 2,
+      "valid": 2,
+      "Q1": 0.08215015414131684,
+      "median": 0.21057207666739403,
+      "Q3": 0.3389939991934712,
+      "IQR": 0.25684384505215435
+    },
+    {
+      "group": "conduction",
+      "metric": "residual_ratio_2D",
+      "total": 2,
+      "valid": 2,
+      "Q1": 0.5302605647736507,
+      "median": 0.684059880017207,
+      "Q3": 0.8378591952607632,
+      "IQR": 0.30759863048711256
+    },
+    {
+      "group": "conduction",
+      "metric": "cond_num",
+      "total": 2,
+      "valid": 2,
+      "Q1": 128.53384478559815,
+      "median": 184.37872879801535,
+      "Q3": 240.22361281043257,
+      "IQR": 111.68976802483442
+    },
+    {
+      "group": "conduction",
+      "metric": "f_evap_abs",
+      "total": 2,
+      "valid": 2,
+      "Q1": 0.03214990610002715,
+      "median": 0.04990307675637915,
+      "Q3": 0.06765624741273116,
+      "IQR": 0.035506341312704005
+    },
+    {
+      "group": "transition",
+      "metric": "c_local_2D",
+      "total": 1,
+      "valid": 1,
+      "Q1": 0.7139873542955935,
+      "median": 0.7139873542955935,
+      "Q3": 0.7139873542955935,
+      "IQR": 0.0
+    },
+    {
+      "group": "transition",
+      "metric": "c_local_4D",
+      "total": 1,
+      "valid": 1,
+      "Q1": 0.8017435270471547,
+      "median": 0.8017435270471547,
+      "Q3": 0.8017435270471547,
+      "IQR": 0.0
+    },
+    {
+      "group": "transition",
+      "metric": "s_2D",
+      "total": 1,
+      "valid": 1,
+      "Q1": 0.48506077822573723,
+      "median": 0.48506077822573723,
+      "Q3": 0.48506077822573723,
+      "IQR": 0.0
+    },
+    {
+      "group": "transition",
+      "metric": "s_4D",
+      "total": 1,
+      "valid": 1,
+      "Q1": 0.5575497371354032,
+      "median": 0.5575497371354032,
+      "Q3": 0.5575497371354032,
+      "IQR": 0.0
+    },
+    {
+      "group": "transition",
+      "metric": "residual_ratio_2D",
+      "total": 1,
+      "valid": 1,
+      "Q1": 0.3467140528635665,
+      "median": 0.3467140528635665,
+      "Q3": 0.3467140528635665,
+      "IQR": 0.0
+    },
+    {
+      "group": "transition",
+      "metric": "cond_num",
+      "total": 1,
+      "valid": 1,
+      "Q1": 105.79043393017352,
+      "median": 105.79043393017352,
+      "Q3": 105.79043393017352,
+      "IQR": 0.0
+    },
+    {
+      "group": "transition",
+      "metric": "f_evap_abs",
+      "total": 1,
+      "valid": 1,
+      "Q1": 0.1871849049719672,
+      "median": 0.1871849049719672,
+      "Q3": 0.1871849049719672,
+      "IQR": 0.0
+    },
+    {
+      "group": "ON_paired",
+      "metric": "c_local_2D",
+      "total": 3,
+      "valid": 3,
+      "Q1": 0.17023076193340925,
+      "median": 0.4046208794892252,
+      "Q3": 0.5593041168924093,
+      "IQR": 0.3890733549590001
+    },
+    {
+      "group": "ON_paired",
+      "metric": "c_local_4D",
+      "total": 3,
+      "valid": 3,
+      "Q1": 0.2916565104332426,
+      "median": 0.7347100473706071,
+      "Q3": 0.7682267872088808,
+      "IQR": 0.47657027677563824
+    },
+    {
+      "group": "ON_paired",
+      "metric": "s_2D",
+      "total": 3,
+      "valid": 3,
+      "Q1": 0.1073799319604202,
+      "median": 0.23502780037001134,
+      "Q3": 0.3600442892978743,
+      "IQR": 0.25266435733745407
+    },
+    {
+      "group": "ON_paired",
+      "metric": "s_4D",
+      "total": 3,
+      "valid": 3,
+      "Q1": 0.21057207666739403,
+      "median": 0.4674159217195484,
+      "Q3": 0.5124828294274758,
+      "IQR": 0.3019107527600818
+    },
+    {
+      "group": "ON_paired",
+      "metric": "residual_ratio_2D",
+      "total": 3,
+      "valid": 3,
+      "Q1": 0.36158765119683045,
+      "median": 0.37646124953009447,
+      "Q3": 0.684059880017207,
+      "IQR": 0.3224722288203765
+    },
+    {
+      "group": "ON_paired",
+      "metric": "cond_num",
+      "total": 3,
+      "valid": 3,
+      "Q1": 89.23969735167722,
+      "median": 105.79043393017352,
+      "Q3": 200.92946537651164,
+      "IQR": 111.68976802483442
+    },
+    {
+      "group": "ON_paired",
+      "metric": "f_evap_abs",
+      "total": 3,
+      "valid": 3,
+      "Q1": 0.04990307675637915,
+      "median": 0.08540941806908316,
+      "Q3": 0.13629716152052518,
+      "IQR": 0.08639408476414603
+    }
+  ],
+  "scale": "eta,1,H_um,kappa_v at each expansion point; shares are squared v4 components",
+  "validity": "Exclude >=8000 K peak, table failures and nonfinite observations. No substitution for failed differences."
+}

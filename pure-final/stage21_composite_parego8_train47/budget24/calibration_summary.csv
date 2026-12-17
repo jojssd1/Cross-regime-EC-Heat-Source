@@ -1,0 +1,2 @@
+﻿case_id,P_W,V_mm_s,init_mode,domain_lz_um,best_joint_score,pass_all,pass_double5,first_hit_eval,early_stopped,n_evals,n_failed,n_over_6000K,W_target_um,W_pred_um,D_target_um,D_pred_um,errW_pct,errD_pct,errProf_pct,fill_sim,fill_target,eta,chi,H_um,kappa_v,q_surf_GW_m2,I_vol_GW_s05_m2,T_cell_K,T_surf_K,inversion_K,best_over_6000K,elapsed_s
+P150_V2600,150.0,2600.0,parego8,400.0,0.9279,True,True,15,False,24,0,0,80.28,76.78,31.18,30.99,-4.36,-0.61,9.28,0.712,0.636,0.538,0.8013,60.46,0.6,49.28,0.0395,4950.9,5369.8,-418.9,False,34.11

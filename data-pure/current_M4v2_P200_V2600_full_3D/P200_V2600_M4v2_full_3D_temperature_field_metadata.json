@@ -1,0 +1,71 @@
+{
+  "status": "complete",
+  "case_id": "P200_V2600",
+  "model": "M4v2_residual_e2e_physics_map",
+  "regime": "conduction",
+  "P_W": 200.0,
+  "V_mm_s": 2600.0,
+  "parameters": {
+    "eta": 0.6181,
+    "chi": 0.4061,
+    "H_um": 58.22,
+    "kappa_v": 1.502
+  },
+  "prediction": {
+    "W_pred_um": 92.65,
+    "D_pred_um": 42.82
+  },
+  "source_fixed": {
+    "surface_radius_um": 28.9025,
+    "depth_kernel": "taper_power",
+    "taper_power": 1.5
+  },
+  "snapshot_scan_fraction": 0.8008000000000025,
+  "snapshot_time_s": 0.000308000000000001,
+  "snapshot_x_laser_um": 1000.8000000000026,
+  "snapshot_field_max_K": 5121.287109375,
+  "full_scan_max_cell_K": 5125.45361328125,
+  "full_scan_max_surface_K": 5311.6884765625,
+  "grid_um": 5.0,
+  "dt_us": 1.0,
+  "substeps": 8,
+  "domain_um_full": [
+    1400.0,
+    400.0,
+    400.0
+  ],
+  "domain_um_solver_half": [
+    1400.0,
+    200.0,
+    400.0
+  ],
+  "grid_shape_full_xyz": [
+    280,
+    80,
+    80
+  ],
+  "grid_shape_solver_half_xyz": [
+    280,
+    40,
+    80
+  ],
+  "field_axes": [
+    "x_scan",
+    "y_transverse",
+    "z_bottom_to_top"
+  ],
+  "temperature_unit": "K",
+  "full_y_construction": "mirror native y-half field across the symmetry plane; cell-centred coordinates -197.5...-2.5 and +2.5...+197.5 um; no center-plane cell is duplicated",
+  "snapshot_definition": "transient 3D field captured near 80% of the 1000 um laser scan; no post-scan cooling and not asserted to be steady-state",
+  "thermal_material_profile_id": "tc4_production_8000K_20261117",
+  "thermal_card_sha256": "a5cecc0b322fac10e57021e8b32bfda50ac6bd190bce7e7cfdda58445ad14969",
+  "evaporation_card_sha256": "251eb226ff4a8a8c0174c6f0d61068c66a6806582ea1ce55193228adffd70e06",
+  "evaporation_branch": "janaf_nasa",
+  "warp_version": "1.19.0",
+  "gpu": "cuda:0",
+  "source_inputs_csv": ".\\data-pure\\planB_temp_slices\\inputs\\planB_4cases_inputs.csv",
+  "source_inputs_csv_sha256": "5b61fd37c680fb6b9f8273719c66c2fd0da55598df5e41b4552e8e343abfddb2",
+  "npz_sha256": "c4bc0589eb9a24acd50a6907f14c4b34b5202a7b647d03674ad7ea11b05f791d",
+  "solve_time_s": 1.4137506000697613,
+  "run_wall_time_s": 3.0979933000635356
+}

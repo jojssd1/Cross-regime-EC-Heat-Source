@@ -1,0 +1,3574 @@
+{
+  "method": "v2_final_composite_forward_gp_mcei",
+  "init_mode": "parego8",
+  "depth_kernel": "taper_power",
+  "r_surface_um": 28.9025,
+  "thermal_constraints": {
+    "q_surf_cap_GW_m2": 68.0,
+    "vol_line_cap_GW_s05_m2": 0.26,
+    "coupled_q_scale": 105.0,
+    "coupled_i_scale": 0.43
+  },
+  "max_safe_surface_power_W": 89.22768171925638,
+  "bounds": {
+    "eta": [
+      0.22,
+      0.92
+    ],
+    "chi": [
+      0.05,
+      0.95
+    ],
+    "H_um": [
+      87.13,
+      280.0
+    ],
+    "kappa_v": [
+      0.6,
+      2.5
+    ]
+  },
+  "warm_seed": {
+    "params": {
+      "eta": 0.8374457005651826,
+      "chi": 0.20833997638775115,
+      "H_um": 171.77699819082315,
+      "kappa_v": 2.0598399581049507
+    },
+    "bounds": {
+      "eta": [
+        0.22,
+        0.92
+      ],
+      "chi": [
+        0.05,
+        0.95
+      ],
+      "H_um": [
+        87.13,
+        280.0
+      ],
+      "kappa_v": [
+        0.6,
+        2.5
+      ]
+    },
+    "depth_kernel": "taper_power",
+    "geometry_seed": {
+      "PiH_ref40": 20.632829224115547,
+      "Pe_ref40": 4.000000000000001,
+      "PiYe_ref40": 10.316414612057773,
+      "D_est_um": 124.47608564552404,
+      "W_est_um": 132.29894308695185,
+      "DW_est": 0.9408698417470627
+    },
+    "narrow_pool_blend": 5.707991384499534e-10,
+    "surface_peak_flux_GW_m2": 26.59307551235009,
+    "volume_line_intensity_GW_s05_m2": 0.11184869491571332,
+    "coupled_thermal_index": 0.5133806298219366,
+    "max_safe_surface_power_W": 89.22768171925638,
+    "r_surface_um": 28.9025
+  },
+  "history": [
+    {
+      "trial": 0,
+      "params": {
+        "eta": 0.8374457005651826,
+        "chi": 0.20833997638775115,
+        "H_um": 171.77699819082315,
+        "kappa_v": 2.0598399581049507
+      },
+      "unit_parameters": [
+        0.8820652865216895,
+        0.1759333070975013,
+        0.43888110224930343,
+        0.7683368200552372
+      ],
+      "status": "failed",
+      "objectives": null,
+      "forward_observables": null,
+      "invalid_penalty": 1000000.0,
+      "result": {
+        "status": "failed",
+        "case_id": "P200_V800",
+        "params": {
+          "eta": 0.8374457005651826,
+          "chi": 0.20833997638775115,
+          "H_um": 171.77699819082315,
+          "kappa_v": 2.0598399581049507
+        },
+        "error_type": "ThermalSimulationInvalid",
+        "error": "thermal simulation invalid: enthalpy_above_table",
+        "solver_call_seconds": 3.2237866998184472,
+        "case_total_seconds": 3.2247329999227077,
+        "trace": {
+          "diag": {
+            "numerically_valid": false,
+            "first_violation": {
+              "kind": "enthalpy_above_table",
+              "rk_evaluation": "predictor",
+              "global_substep_1based": 1013,
+              "macro_step_1based": 127,
+              "evaluation_time_s": 0.000126625,
+              "cell_index_0based": [
+                59,
+                0,
+                89
+              ],
+              "cell_center_xyz_um": [
+                297.49999999999994,
+                2.5,
+                447.5
+              ],
+              "depth_below_top_um": 2.5,
+              "ordering": "Earliest discrete RK evaluation; ties resolve by lowest cell index then category. Not an exact continuous crossing time."
+            },
+            "table_coverage": {
+              "enthalpy_temperature_K": [
+                250.0,
+                8000.0
+              ],
+              "enthalpy_J_m3": [
+                -119535979.83938777,
+                28318895797.802727
+              ],
+              "conductivity_lookup_temperature_K": [
+                250.0,
+                8000.0
+              ],
+              "material_cp_nodes_K": [
+                293.15,
+                8000.0
+              ],
+              "material_k_nodes_K": [
+                293.15,
+                8000.0
+              ],
+              "evaporation_temperature_K": null,
+              "material_extrapolation": "Existing endpoint-hold law; ranges are reported, not silently extended."
+            },
+            "max_surface_T_K": 8648.2216796875,
+            "surface_peak_scope": "All top faces sampled at completed macro steps, using the same boundary reconstruction as the solver.",
+            "physical_temperature_validation_established": false,
+            "clamped_fields_usable": false,
+            "solve_time_until_rejection_s": 3.2233327999711037
+          },
+          "surf": 8648.2216796875,
+          "cell": 8000.0,
+          "clamp": 47575,
+          "seconds": 3.2237772999797016
+        }
+      },
+      "evaluation_elapsed_seconds": 3.2527711000293493,
+      "proposal": "warm_seed"
+    },
+    {
+      "trial": 1,
+      "params": {
+        "eta": 0.8699432181995107,
+        "chi": 0.35088785830901015,
+        "H_um": 203.3286082739288,
+        "kappa_v": 1.856050764277152
+      },
+      "unit_parameters": [
+        0.9284903117135866,
+        0.3343198425655669,
+        0.6024711374186177,
+        0.6610793496195537
+      ],
+      "status": "failed",
+      "objectives": null,
+      "forward_observables": null,
+      "invalid_penalty": 1000000.0,
+      "result": {
+        "status": "failed",
+        "case_id": "P200_V800",
+        "params": {
+          "eta": 0.8699432181995107,
+          "chi": 0.35088785830901015,
+          "H_um": 203.3286082739288,
+          "kappa_v": 1.856050764277152
+        },
+        "error_type": "ThermalSimulationInvalid",
+        "error": "thermal simulation invalid: enthalpy_above_table",
+        "solver_call_seconds": 3.181683300063014,
+        "case_total_seconds": 3.1826073001138866,
+        "trace": {
+          "diag": {
+            "numerically_valid": false,
+            "first_violation": {
+              "kind": "enthalpy_above_table",
+              "rk_evaluation": "predictor",
+              "global_substep_1based": 144,
+              "macro_step_1based": 18,
+              "evaluation_time_s": 1.8e-05,
+              "cell_index_0based": [
+                42,
+                0,
+                89
+              ],
+              "cell_center_xyz_um": [
+                212.5,
+                2.5,
+                447.5
+              ],
+              "depth_below_top_um": 2.5,
+              "ordering": "Earliest discrete RK evaluation; ties resolve by lowest cell index then category. Not an exact continuous crossing time."
+            },
+            "table_coverage": {
+              "enthalpy_temperature_K": [
+                250.0,
+                8000.0
+              ],
+              "enthalpy_J_m3": [
+                -119535979.83938777,
+                28318895797.802727
+              ],
+              "conductivity_lookup_temperature_K": [
+                250.0,
+                8000.0
+              ],
+              "material_cp_nodes_K": [
+                293.15,
+                8000.0
+              ],
+              "material_k_nodes_K": [
+                293.15,
+                8000.0
+              ],
+              "evaporation_temperature_K": null,
+              "material_extrapolation": "Existing endpoint-hold law; ranges are reported, not silently extended."
+            },
+            "max_surface_T_K": 9117.1123046875,
+            "surface_peak_scope": "All top faces sampled at completed macro steps, using the same boundary reconstruction as the solver.",
+            "physical_temperature_validation_established": false,
+            "clamped_fields_usable": false,
+            "solve_time_until_rejection_s": 3.1812536001671106
+          },
+          "surf": 9117.1123046875,
+          "cell": 8000.0,
+          "clamp": 428109,
+          "seconds": 3.1816758001223207
+        }
+      },
+      "evaluation_elapsed_seconds": 3.2104719998314977,
+      "proposal": "warm_local_lhs"
+    },
+    {
+      "trial": 2,
+      "params": {
+        "eta": 0.856429593757479,
+        "chi": 0.44228296305485,
+        "H_um": 150.37920424611843,
+        "kappa_v": 2.266184209923472
+      },
+      "unit_parameters": [
+        0.9091851339392556,
+        0.4358699589498334,
+        0.3279369743667674,
+        0.8769390578544589
+      ],
+      "status": "failed",
+      "objectives": null,
+      "forward_observables": null,
+      "invalid_penalty": 1000000.0,
+      "result": {
+        "status": "failed",
+        "case_id": "P200_V800",
+        "params": {
+          "eta": 0.856429593757479,
+          "chi": 0.44228296305485,
+          "H_um": 150.37920424611843,
+          "kappa_v": 2.266184209923472
+        },
+        "error_type": "ThermalSimulationInvalid",
+        "error": "thermal simulation invalid: enthalpy_above_table",
+        "solver_call_seconds": 3.1847609002143145,
+        "case_total_seconds": 3.185715999919921,
+        "trace": {
+          "diag": {
+            "numerically_valid": false,
+            "first_violation": {
+              "kind": "enthalpy_above_table",
+              "rk_evaluation": "predictor",
+              "global_substep_1based": 81,
+              "macro_step_1based": 11,
+              "evaluation_time_s": 1.0124999999999999e-05,
+              "cell_index_0based": [
+                41,
+                0,
+                89
+              ],
+              "cell_center_xyz_um": [
+                207.49999999999997,
+                2.5,
+                447.5
+              ],
+              "depth_below_top_um": 2.5,
+              "ordering": "Earliest discrete RK evaluation; ties resolve by lowest cell index then category. Not an exact continuous crossing time."
+            },
+            "table_coverage": {
+              "enthalpy_temperature_K": [
+                250.0,
+                8000.0
+              ],
+              "enthalpy_J_m3": [
+                -119535979.83938777,
+                28318895797.802727
+              ],
+              "conductivity_lookup_temperature_K": [
+                250.0,
+                8000.0
+              ],
+              "material_cp_nodes_K": [
+                293.15,
+                8000.0
+              ],
+              "material_k_nodes_K": [
+                293.15,
+                8000.0
+              ],
+              "evaporation_temperature_K": null,
+              "material_extrapolation": "Existing endpoint-hold law; ranges are reported, not silently extended."
+            },
+            "max_surface_T_K": 9381.0400390625,
+            "surface_peak_scope": "All top faces sampled at completed macro steps, using the same boundary reconstruction as the solver.",
+            "physical_temperature_validation_established": false,
+            "clamped_fields_usable": false,
+            "solve_time_until_rejection_s": 3.1843266000505537
+          },
+          "surf": 9381.0400390625,
+          "cell": 8000.0,
+          "clamp": 665337,
+          "seconds": 3.1847529001533985
+        }
+      },
+      "evaluation_elapsed_seconds": 3.214703799923882,
+      "proposal": "warm_local_lhs"
+    },
+    {
+      "trial": 3,
+      "params": {
+        "eta": 0.92,
+        "chi": 0.34413186329318635,
+        "H_um": 194.88992535339042,
+        "kappa_v": 2.3567106384000476
+      },
+      "unit_parameters": [
+        1.0,
+        0.32681318143687377,
+        0.5587179206376856,
+        0.9245845465263409
+      ],
+      "status": "failed",
+      "objectives": null,
+      "forward_observables": null,
+      "invalid_penalty": 1000000.0,
+      "result": {
+        "status": "failed",
+        "case_id": "P200_V800",
+        "params": {
+          "eta": 0.92,
+          "chi": 0.34413186329318635,
+          "H_um": 194.88992535339042,
+          "kappa_v": 2.3567106384000476
+        },
+        "error_type": "ThermalSimulationInvalid",
+        "error": "thermal simulation invalid: enthalpy_above_table",
+        "solver_call_seconds": 3.1851209001615644,
+        "case_total_seconds": 3.1861252000089735,
+        "trace": {
+          "diag": {
+            "numerically_valid": false,
+            "first_violation": {
+              "kind": "enthalpy_above_table",
+              "rk_evaluation": "predictor",
+              "global_substep_1based": 137,
+              "macro_step_1based": 18,
+              "evaluation_time_s": 1.7125e-05,
+              "cell_index_0based": [
+                42,
+                0,
+                89
+              ],
+              "cell_center_xyz_um": [
+                212.5,
+                2.5,
+                447.5
+              ],
+              "depth_below_top_um": 2.5,
+              "ordering": "Earliest discrete RK evaluation; ties resolve by lowest cell index then category. Not an exact continuous crossing time."
+            },
+            "table_coverage": {
+              "enthalpy_temperature_K": [
+                250.0,
+                8000.0
+              ],
+              "enthalpy_J_m3": [
+                -119535979.83938777,
+                28318895797.802727
+              ],
+              "conductivity_lookup_temperature_K": [
+                250.0,
+                8000.0
+              ],
+              "material_cp_nodes_K": [
+                293.15,
+                8000.0
+              ],
+              "material_k_nodes_K": [
+                293.15,
+                8000.0
+              ],
+              "evaporation_temperature_K": null,
+              "material_extrapolation": "Existing endpoint-hold law; ranges are reported, not silently extended."
+            },
+            "max_surface_T_K": 9155.9697265625,
+            "surface_peak_scope": "All top faces sampled at completed macro steps, using the same boundary reconstruction as the solver.",
+            "physical_temperature_validation_established": false,
+            "clamped_fields_usable": false,
+            "solve_time_until_rejection_s": 3.1846892999019474
+          },
+          "surf": 9155.9697265625,
+          "cell": 8000.0,
+          "clamp": 463275,
+          "seconds": 3.1851129001006484
+        }
+      },
+      "evaluation_elapsed_seconds": 3.216656400123611,
+      "proposal": "warm_local_lhs"
+    },
+    {
+      "trial": 4,
+      "params": {
+        "eta": 0.9040852245015503,
+        "chi": 0.2921143475983335,
+        "H_um": 147.8938115646152,
+        "kappa_v": 2.1850230540410482
+      },
+      "unit_parameters": [
+        0.977264606430786,
+        0.26901594177592614,
+        0.3150506121460839,
+        0.8342226600216045
+      ],
+      "status": "failed",
+      "objectives": null,
+      "forward_observables": null,
+      "invalid_penalty": 1000000.0,
+      "result": {
+        "status": "failed",
+        "case_id": "P200_V800",
+        "params": {
+          "eta": 0.9040852245015503,
+          "chi": 0.2921143475983335,
+          "H_um": 147.8938115646152,
+          "kappa_v": 2.1850230540410482
+        },
+        "error_type": "ThermalSimulationInvalid",
+        "error": "thermal simulation invalid: enthalpy_above_table",
+        "solver_call_seconds": 3.1947997000534087,
+        "case_total_seconds": 3.195720500079915,
+        "trace": {
+          "diag": {
+            "numerically_valid": false,
+            "first_violation": {
+              "kind": "enthalpy_above_table",
+              "rk_evaluation": "predictor",
+              "global_substep_1based": 182,
+              "macro_step_1based": 23,
+              "evaluation_time_s": 2.2749999999999997e-05,
+              "cell_index_0based": [
+                43,
+                0,
+                89
+              ],
+              "cell_center_xyz_um": [
+                217.49999999999997,
+                2.5,
+                447.5
+              ],
+              "depth_below_top_um": 2.5,
+              "ordering": "Earliest discrete RK evaluation; ties resolve by lowest cell index then category. Not an exact continuous crossing time."
+            },
+            "table_coverage": {
+              "enthalpy_temperature_K": [
+                250.0,
+                8000.0
+              ],
+              "enthalpy_J_m3": [
+                -119535979.83938777,
+                28318895797.802727
+              ],
+              "conductivity_lookup_temperature_K": [
+                250.0,
+                8000.0
+              ],
+              "material_cp_nodes_K": [
+                293.15,
+                8000.0
+              ],
+              "material_k_nodes_K": [
+                293.15,
+                8000.0
+              ],
+              "evaporation_temperature_K": null,
+              "material_extrapolation": "Existing endpoint-hold law; ranges are reported, not silently extended."
+            },
+            "max_surface_T_K": 8974.2646484375,
+            "surface_peak_scope": "All top faces sampled at completed macro steps, using the same boundary reconstruction as the solver.",
+            "physical_temperature_validation_established": false,
+            "clamped_fields_usable": false,
+            "solve_time_until_rejection_s": 3.1943878999445587
+          },
+          "surf": 8974.2646484375,
+          "cell": 8000.0,
+          "clamp": 444348,
+          "seconds": 3.194791000103578
+        }
+      },
+      "evaluation_elapsed_seconds": 3.2233368998859078,
+      "proposal": "warm_local_lhs"
+    },
+    {
+      "trial": 5,
+      "params": {
+        "eta": 0.24018656888976694,
+        "chi": 0.6078513520769775,
+        "H_um": 193.73928098831325,
+        "kappa_v": 1.7829265028238295
+      },
+      "unit_parameters": [
+        0.028837955556809902,
+        0.6198348356410861,
+        0.5527520142495632,
+        0.6225928962230682
+      ],
+      "status": "complete",
+      "objectives": [
+        25.494344645735666,
+        59.31872716100764,
+        69.52868008711724
+      ],
+      "forward_observables": {
+        "W": 102.95191456852245,
+        "D": 51.40078823206686,
+        "w25": 99.26084033512971,
+        "w50": 87.32358571593113,
+        "w75": 64.8437025363162,
+        "w90": 41.28563019249392,
+        "T_c": 5667.33251953125,
+        "T_s": 6214.0048828125
+      },
+      "invalid_penalty": null,
+      "result": {
+        "status": "complete",
+        "case_id": "P200_V800",
+        "source_model": "pure3_finite_depth_dual_channel_v2_final",
+        "depth_kernel": "taper_power",
+        "kernel_param": 1.5,
+        "r_surface_um": 28.9025,
+        "domain_um": [
+          1400.0,
+          200.0,
+          450.0
+        ],
+        "criterion": "solidus",
+        "criterion_T_K": 1878.15,
+        "params": {
+          "eta": 0.24018656888976694,
+          "chi": 0.6078513520769775,
+          "H_um": 193.73928098831325,
+          "kappa_v": 1.7829265028238295
+        },
+        "surface_peak_flux_GW_m2": 22.252837892756663,
+        "volume_line_intensity_GW_s05_m2": 0.015143711710936342,
+        "W_pred_um": 102.95191456852245,
+        "D_pred_um": 51.40078823206686,
+        "W_target_um": 138.18,
+        "D_target_um": 126.35,
+        "W_error_pct": -25.494344645735666,
+        "D_error_pct": -59.31872716100764,
+        "contour_profile_error_pct": 69.52868008711724,
+        "area_fill_sim": 0.7642927886983563,
+        "area_fill_target": 0.760366612244364,
+        "objectives": [
+          25.494344645735666,
+          59.31872716100764,
+          69.52868008711724
+        ],
+        "max_cell_T_K": 5667.33251953125,
+        "max_surface_T_K": 6214.0048828125,
+        "subsurface_inversion_K": -546.67236328125,
+        "guard_band_reached": true,
+        "best_section_um": 605.0,
+        "solve_time_s": 3.1939479999709874,
+        "solver_call_seconds": 3.1959281000308692,
+        "case_total_seconds": 3.1988485001493245,
+        "profile": {
+          "W_surface_um": 102.95191456852245,
+          "W_max_um": 102.95191456852245,
+          "D_um": 51.40078823206686,
+          "surface_intersections_y_um": [
+            -51.47595728426123,
+            51.47595728426123
+          ],
+          "surface_half_interval_y_um": [
+            0.0,
+            51.47595728426123
+          ],
+          "surface_melt_connected_to_centerline": true,
+          "profile_depth_um": [
+            447.5,
+            442.49999999999994,
+            437.5,
+            432.5,
+            427.5,
+            422.49999999999994,
+            417.5,
+            412.5,
+            407.5,
+            402.49999999999994,
+            397.5,
+            392.5,
+            387.5,
+            382.5,
+            377.5,
+            372.5,
+            367.5,
+            362.5,
+            357.49999999999994,
+            352.5,
+            347.5,
+            342.50000000000006,
+            337.5,
+            332.5,
+            327.5,
+            322.5,
+            317.49999999999994,
+            312.5,
+            307.5,
+            302.50000000000006,
+            297.5,
+            292.5,
+            287.5,
+            282.5,
+            277.49999999999994,
+            272.5,
+            267.5,
+            262.50000000000006,
+            257.5,
+            252.5,
+            247.5,
+            242.5,
+            237.5,
+            232.5,
+            227.5,
+            222.50000000000003,
+            217.5,
+            212.50000000000003,
+            207.5,
+            202.5,
+            197.50000000000003,
+            192.50000000000003,
+            187.5,
+            182.5,
+            177.50000000000003,
+            172.50000000000003,
+            167.5,
+            162.5,
+            157.50000000000003,
+            152.50000000000003,
+            147.5,
+            142.5,
+            137.50000000000003,
+            132.50000000000003,
+            127.50000000000001,
+            122.5,
+            117.50000000000004,
+            112.50000000000003,
+            107.50000000000001,
+            102.5,
+            97.50000000000004,
+            92.50000000000003,
+            87.50000000000001,
+            82.5,
+            77.50000000000004,
+            72.50000000000003,
+            67.50000000000001,
+            62.5,
+            57.50000000000004,
+            52.50000000000003,
+            47.500000000000014,
+            42.5,
+            37.50000000000004,
+            32.50000000000003,
+            27.500000000000018,
+            22.500000000000004,
+            17.500000000000046,
+            12.500000000000032,
+            7.5000000000000195,
+            2.5000000000000067,
+            0.0
+          ],
+          "profile_width_um": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            36.73944425162381,
+            55.081332640725336,
+            67.44061263150074,
+            77.14146487242675,
+            85.07834535375811,
+            91.31649000025202,
+            95.86607333031044,
+            99.51651513093789,
+            101.80661718247796,
+            102.94926120711244,
+            102.95191456852245
+          ]
+        },
+        "contour_y_depth_um": [
+          [
+            -51.47595728426123,
+            0.0
+          ],
+          [
+            -51.47463060355622,
+            2.5000000000000067
+          ],
+          [
+            -50.90330859123898,
+            7.5000000000000195
+          ],
+          [
+            -49.758257565468945,
+            12.500000000000032
+          ],
+          [
+            -47.93303666515522,
+            17.500000000000046
+          ],
+          [
+            -45.65824500012601,
+            22.500000000000004
+          ],
+          [
+            -42.539172676879055,
+            27.500000000000018
+          ],
+          [
+            -38.570732436213376,
+            32.50000000000003
+          ],
+          [
+            -33.72030631575037,
+            37.50000000000004
+          ],
+          [
+            -27.540666320362668,
+            42.5
+          ],
+          [
+            -18.369722125811904,
+            47.500000000000014
+          ],
+          [
+            -0.0,
+            51.40078823206686
+          ],
+          [
+            18.369722125811904,
+            47.500000000000014
+          ],
+          [
+            27.540666320362668,
+            42.5
+          ],
+          [
+            33.72030631575037,
+            37.50000000000004
+          ],
+          [
+            38.570732436213376,
+            32.50000000000003
+          ],
+          [
+            42.539172676879055,
+            27.500000000000018
+          ],
+          [
+            45.65824500012601,
+            22.500000000000004
+          ],
+          [
+            47.93303666515522,
+            17.500000000000046
+          ],
+          [
+            49.758257565468945,
+            12.500000000000032
+          ],
+          [
+            50.90330859123898,
+            7.5000000000000195
+          ],
+          [
+            51.47463060355622,
+            2.5000000000000067
+          ],
+          [
+            51.47595728426123,
+            0.0
+          ]
+        ],
+        "trace": {
+          "cell": 5667.33251953125,
+          "surf": 6214.0048828125,
+          "clamp": 0,
+          "seconds": 3.1959237998817116
+        }
+      },
+      "evaluation_elapsed_seconds": 3.2280875998549163,
+      "proposal": "initial_thermal_feasible_sobol"
+    },
+    {
+      "trial": 6,
+      "params": {
+        "eta": 0.8058053099364043,
+        "chi": 0.09683255292475224,
+        "H_um": 103.92968977204524,
+        "kappa_v": 1.307031315099448
+      },
+      "unit_parameters": [
+        0.8368647284805775,
+        0.05203616991639137,
+        0.08710369560867548,
+        0.37212174478918314
+      ],
+      "status": "failed",
+      "objectives": null,
+      "forward_observables": null,
+      "invalid_penalty": 1000000.0,
+      "result": {
+        "status": "failed",
+        "case_id": "P200_V800",
+        "params": {
+          "eta": 0.8058053099364043,
+          "chi": 0.09683255292475224,
+          "H_um": 103.92968977204524,
+          "kappa_v": 1.307031315099448
+        },
+        "error_type": "ThermalSimulationInvalid",
+        "error": "thermal simulation invalid: enthalpy_above_table",
+        "solver_call_seconds": 3.221058600116521,
+        "case_total_seconds": 3.222293799975887,
+        "trace": {
+          "diag": {
+            "numerically_valid": false,
+            "first_violation": {
+              "kind": "enthalpy_above_table",
+              "rk_evaluation": "predictor",
+              "global_substep_1based": 418,
+              "macro_step_1based": 53,
+              "evaluation_time_s": 5.2249999999999996e-05,
+              "cell_index_0based": [
+                47,
+                0,
+                89
+              ],
+              "cell_center_xyz_um": [
+                237.49999999999997,
+                2.5,
+                447.5
+              ],
+              "depth_below_top_um": 2.5,
+              "ordering": "Earliest discrete RK evaluation; ties resolve by lowest cell index then category. Not an exact continuous crossing time."
+            },
+            "table_coverage": {
+              "enthalpy_temperature_K": [
+                250.0,
+                8000.0
+              ],
+              "enthalpy_J_m3": [
+                -119535979.83938777,
+                28318895797.802727
+              ],
+              "conductivity_lookup_temperature_K": [
+                250.0,
+                8000.0
+              ],
+              "material_cp_nodes_K": [
+                293.15,
+                8000.0
+              ],
+              "material_k_nodes_K": [
+                293.15,
+                8000.0
+              ],
+              "evaporation_temperature_K": null,
+              "material_extrapolation": "Existing endpoint-hold law; ranges are reported, not silently extended."
+            },
+            "max_surface_T_K": 8341.3173828125,
+            "surface_peak_scope": "All top faces sampled at completed macro steps, using the same boundary reconstruction as the solver.",
+            "physical_temperature_validation_established": false,
+            "clamped_fields_usable": false,
+            "solve_time_until_rejection_s": 3.220622699940577
+          },
+          "surf": 8341.3173828125,
+          "cell": 8000.0,
+          "clamp": 228119,
+          "seconds": 3.221049099927768
+        }
+      },
+      "evaluation_elapsed_seconds": 3.2516109999269247,
+      "proposal": "initial_thermal_feasible_sobol"
+    },
+    {
+      "trial": 7,
+      "params": {
+        "eta": 0.5319425515644253,
+        "chi": 0.3577558308839798,
+        "H_um": 145.23459945800715,
+        "kappa_v": 0.8854474450461567
+      },
+      "unit_parameters": [
+        0.44563221652060747,
+        0.341950923204422,
+        0.30126302409917116,
+        0.15023549739271402
+      ],
+      "status": "failed",
+      "objectives": null,
+      "forward_observables": null,
+      "invalid_penalty": 1000000.0,
+      "result": {
+        "status": "failed",
+        "case_id": "P200_V800",
+        "params": {
+          "eta": 0.5319425515644253,
+          "chi": 0.3577558308839798,
+          "H_um": 145.23459945800715,
+          "kappa_v": 0.8854474450461567
+        },
+        "error_type": "ThermalSimulationInvalid",
+        "error": "thermal simulation invalid: enthalpy_above_table",
+        "solver_call_seconds": 3.220301999943331,
+        "case_total_seconds": 3.221334199886769,
+        "trace": {
+          "diag": {
+            "numerically_valid": false,
+            "first_violation": {
+              "kind": "enthalpy_above_table",
+              "rk_evaluation": "predictor",
+              "global_substep_1based": 854,
+              "macro_step_1based": 107,
+              "evaluation_time_s": 0.00010674999999999999,
+              "cell_index_0based": [
+                56,
+                0,
+                89
+              ],
+              "cell_center_xyz_um": [
+                282.5,
+                2.5,
+                447.5
+              ],
+              "depth_below_top_um": 2.5,
+              "ordering": "Earliest discrete RK evaluation; ties resolve by lowest cell index then category. Not an exact continuous crossing time."
+            },
+            "table_coverage": {
+              "enthalpy_temperature_K": [
+                250.0,
+                8000.0
+              ],
+              "enthalpy_J_m3": [
+                -119535979.83938777,
+                28318895797.802727
+              ],
+              "conductivity_lookup_temperature_K": [
+                250.0,
+                8000.0
+              ],
+              "material_cp_nodes_K": [
+                293.15,
+                8000.0
+              ],
+              "material_k_nodes_K": [
+                293.15,
+                8000.0
+              ],
+              "evaporation_temperature_K": null,
+              "material_extrapolation": "Existing endpoint-hold law; ranges are reported, not silently extended."
+            },
+            "max_surface_T_K": 8714.955078125,
+            "surface_peak_scope": "All top faces sampled at completed macro steps, using the same boundary reconstruction as the solver.",
+            "physical_temperature_validation_established": false,
+            "clamped_fields_usable": false,
+            "solve_time_until_rejection_s": 3.219870900036767
+          },
+          "surf": 8714.955078125,
+          "cell": 8000.0,
+          "clamp": 44688,
+          "seconds": 3.220294199883938
+        }
+      },
+      "evaluation_elapsed_seconds": 3.252044799970463,
+      "proposal": "initial_thermal_feasible_sobol"
+    },
+    {
+      "trial": 8,
+      "params": {
+        "eta": 0.2302673228830099,
+        "chi": 0.11183748310431837,
+        "H_um": 276.4818771207705,
+        "kappa_v": 0.8117092345841228
+      },
+      "unit_parameters": [
+        0.014667604118585587,
+        0.06870831456035376,
+        0.9817590974271297,
+        0.11142591293901205
+      ],
+      "status": "complete",
+      "objectives": [
+        56.34330285460407,
+        32.689036168414454,
+        78.3798147871014
+      ],
+      "forward_observables": {
+        "W": 60.32482411550811,
+        "D": 85.04740280120834,
+        "w25": 49.555964212782726,
+        "w50": 32.633840576263225,
+        "w75": 19.0128586639307,
+        "w90": 11.177441854974457,
+        "T_c": 3259.949462890625,
+        "T_s": 3436.53125
+      },
+      "invalid_penalty": null,
+      "result": {
+        "status": "complete",
+        "case_id": "P200_V800",
+        "source_model": "pure3_finite_depth_dual_channel_v2_final",
+        "depth_kernel": "taper_power",
+        "kernel_param": 1.5,
+        "r_surface_um": 28.9025,
+        "domain_um": [
+          1400.0,
+          200.0,
+          450.0
+        ],
+        "criterion": "solidus",
+        "criterion_T_K": 1878.15,
+        "params": {
+          "eta": 0.2302673228830099,
+          "chi": 0.11183748310431837,
+          "H_um": 276.4818771207705,
+          "kappa_v": 0.8117092345841228
+        },
+        "surface_peak_flux_GW_m2": 3.9251747414292253,
+        "volume_line_intensity_GW_s05_m2": 0.03414877562059376,
+        "W_pred_um": 60.32482411550811,
+        "D_pred_um": 85.04740280120834,
+        "W_target_um": 138.18,
+        "D_target_um": 126.35,
+        "W_error_pct": -56.34330285460407,
+        "D_error_pct": -32.689036168414454,
+        "contour_profile_error_pct": 78.3798147871014,
+        "area_fill_sim": 0.5593512904966453,
+        "area_fill_target": 0.760366612244364,
+        "objectives": [
+          56.34330285460407,
+          32.689036168414454,
+          78.3798147871014
+        ],
+        "max_cell_T_K": 3259.949462890625,
+        "max_surface_T_K": 3436.53125,
+        "subsurface_inversion_K": -176.581787109375,
+        "guard_band_reached": false,
+        "best_section_um": 505.0,
+        "solve_time_s": 3.204454399878159,
+        "solver_call_seconds": 3.2061485999729484,
+        "case_total_seconds": 3.2092110000085086,
+        "profile": {
+          "W_surface_um": 60.32482411550811,
+          "W_max_um": 60.32482411550811,
+          "D_um": 85.04740280120834,
+          "surface_intersections_y_um": [
+            -30.162412057754054,
+            30.162412057754054
+          ],
+          "surface_half_interval_y_um": [
+            0.0,
+            30.162412057754054
+          ],
+          "surface_melt_connected_to_centerline": true,
+          "profile_depth_um": [
+            447.5,
+            442.49999999999994,
+            437.5,
+            432.5,
+            427.5,
+            422.49999999999994,
+            417.5,
+            412.5,
+            407.5,
+            402.49999999999994,
+            397.5,
+            392.5,
+            387.5,
+            382.5,
+            377.5,
+            372.5,
+            367.5,
+            362.5,
+            357.49999999999994,
+            352.5,
+            347.5,
+            342.50000000000006,
+            337.5,
+            332.5,
+            327.5,
+            322.5,
+            317.49999999999994,
+            312.5,
+            307.5,
+            302.50000000000006,
+            297.5,
+            292.5,
+            287.5,
+            282.5,
+            277.49999999999994,
+            272.5,
+            267.5,
+            262.50000000000006,
+            257.5,
+            252.5,
+            247.5,
+            242.5,
+            237.5,
+            232.5,
+            227.5,
+            222.50000000000003,
+            217.5,
+            212.50000000000003,
+            207.5,
+            202.5,
+            197.50000000000003,
+            192.50000000000003,
+            187.5,
+            182.5,
+            177.50000000000003,
+            172.50000000000003,
+            167.5,
+            162.5,
+            157.50000000000003,
+            152.50000000000003,
+            147.5,
+            142.5,
+            137.50000000000003,
+            132.50000000000003,
+            127.50000000000001,
+            122.5,
+            117.50000000000004,
+            112.50000000000003,
+            107.50000000000001,
+            102.5,
+            97.50000000000004,
+            92.50000000000003,
+            87.50000000000001,
+            82.5,
+            77.50000000000004,
+            72.50000000000003,
+            67.50000000000001,
+            62.5,
+            57.50000000000004,
+            52.50000000000003,
+            47.500000000000014,
+            42.5,
+            37.50000000000004,
+            32.50000000000003,
+            27.500000000000018,
+            22.500000000000004,
+            17.500000000000046,
+            12.500000000000032,
+            7.5000000000000195,
+            2.5000000000000067,
+            0.0
+          ],
+          "profile_width_um": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            6.888657604773205,
+            10.316547825609703,
+            14.812841182591132,
+            16.903647499771452,
+            19.742846246742506,
+            23.012730299424376,
+            25.987729370708088,
+            29.10483814417216,
+            32.650648711608284,
+            36.36876601104188,
+            40.531052371345915,
+            44.63515785821514,
+            48.644100142385355,
+            52.32646732790911,
+            55.48558845904529,
+            58.17346902187902,
+            59.96023490810124,
+            60.32482411550811
+          ]
+        },
+        "contour_y_depth_um": [
+          [
+            -30.162412057754054,
+            0.0
+          ],
+          [
+            -29.98011745405062,
+            2.5000000000000067
+          ],
+          [
+            -29.08673451093951,
+            7.5000000000000195
+          ],
+          [
+            -27.742794229522644,
+            12.500000000000032
+          ],
+          [
+            -26.163233663954554,
+            17.500000000000046
+          ],
+          [
+            -24.322050071192677,
+            22.500000000000004
+          ],
+          [
+            -22.31757892910757,
+            27.500000000000018
+          ],
+          [
+            -20.265526185672957,
+            32.50000000000003
+          ],
+          [
+            -18.18438300552094,
+            37.50000000000004
+          ],
+          [
+            -16.325324355804142,
+            42.5
+          ],
+          [
+            -14.55241907208608,
+            47.500000000000014
+          ],
+          [
+            -12.993864685354044,
+            52.50000000000003
+          ],
+          [
+            -11.506365149712188,
+            57.50000000000004
+          ],
+          [
+            -9.871423123371253,
+            62.5
+          ],
+          [
+            -8.451823749885726,
+            67.50000000000001
+          ],
+          [
+            -7.406420591295566,
+            72.50000000000003
+          ],
+          [
+            -5.158273912804852,
+            77.50000000000004
+          ],
+          [
+            -3.4443288023866026,
+            82.5
+          ],
+          [
+            -0.0,
+            85.04740280120834
+          ],
+          [
+            3.4443288023866026,
+            82.5
+          ],
+          [
+            5.158273912804852,
+            77.50000000000004
+          ],
+          [
+            7.406420591295566,
+            72.50000000000003
+          ],
+          [
+            8.451823749885726,
+            67.50000000000001
+          ],
+          [
+            9.871423123371253,
+            62.5
+          ],
+          [
+            11.506365149712188,
+            57.50000000000004
+          ],
+          [
+            12.993864685354044,
+            52.50000000000003
+          ],
+          [
+            14.55241907208608,
+            47.500000000000014
+          ],
+          [
+            16.325324355804142,
+            42.5
+          ],
+          [
+            18.18438300552094,
+            37.50000000000004
+          ],
+          [
+            20.265526185672957,
+            32.50000000000003
+          ],
+          [
+            22.31757892910757,
+            27.500000000000018
+          ],
+          [
+            24.322050071192677,
+            22.500000000000004
+          ],
+          [
+            26.163233663954554,
+            17.500000000000046
+          ],
+          [
+            27.742794229522644,
+            12.500000000000032
+          ],
+          [
+            29.08673451093951,
+            7.5000000000000195
+          ],
+          [
+            29.98011745405062,
+            2.5000000000000067
+          ],
+          [
+            30.162412057754054,
+            0.0
+          ]
+        ],
+        "trace": {
+          "cell": 3259.949462890625,
+          "surf": 3436.53125,
+          "clamp": 0,
+          "seconds": 3.2061441000550985
+        }
+      },
+      "evaluation_elapsed_seconds": 3.239552800077945,
+      "proposal": "composite_sobol_fallback"
+    },
+    {
+      "trial": 9,
+      "params": {
+        "eta": 0.26157828195020555,
+        "chi": 0.9442448603920638,
+        "H_um": 89.78479551827535,
+        "kappa_v": 0.9229614917188882
+      },
+      "unit_parameters": [
+        0.059397545643150806,
+        0.9936054004356265,
+        0.01376468874514103,
+        0.1699797324836254
+      ],
+      "status": "complete",
+      "objectives": [
+        13.097409759390288,
+        55.541000533716534,
+        60.57509091067167
+      ],
+      "forward_observables": {
+        "W": 120.0819991944745,
+        "D": 56.173945825649156,
+        "w25": 115.97741005046768,
+        "w50": 103.44722603440866,
+        "w75": 78.35276805571019,
+        "w90": 49.918132771265284,
+        "T_c": 7358.357421875,
+        "T_s": 8234.806640625
+      },
+      "invalid_penalty": null,
+      "result": {
+        "status": "complete",
+        "case_id": "P200_V800",
+        "source_model": "pure3_finite_depth_dual_channel_v2_final",
+        "depth_kernel": "taper_power",
+        "kernel_param": 1.5,
+        "r_surface_um": 28.9025,
+        "domain_um": [
+          1400.0,
+          200.0,
+          450.0
+        ],
+        "criterion": "solidus",
+        "criterion_T_K": 1878.15,
+        "params": {
+          "eta": 0.26157828195020555,
+          "chi": 0.9442448603920638,
+          "H_um": 89.78479551827535,
+          "kappa_v": 0.9229614917188882
+        },
+        "surface_peak_flux_GW_m2": 37.64658716275652,
+        "volume_line_intensity_GW_s05_m2": 0.00703249284814743,
+        "W_pred_um": 120.0819991944745,
+        "D_pred_um": 56.173945825649156,
+        "W_target_um": 138.18,
+        "D_target_um": 126.35,
+        "W_error_pct": -13.097409759390288,
+        "D_error_pct": -55.541000533716534,
+        "contour_profile_error_pct": 60.57509091067167,
+        "area_fill_sim": 0.7758048057795186,
+        "area_fill_target": 0.760366612244364,
+        "objectives": [
+          13.097409759390288,
+          55.541000533716534,
+          60.57509091067167
+        ],
+        "max_cell_T_K": 7358.357421875,
+        "max_surface_T_K": 8234.806640625,
+        "subsurface_inversion_K": -876.44921875,
+        "guard_band_reached": true,
+        "best_section_um": 605.0,
+        "solve_time_s": 3.2113523001316935,
+        "solver_call_seconds": 3.213322800118476,
+        "case_total_seconds": 3.216588400071487,
+        "profile": {
+          "W_surface_um": 120.0819991944745,
+          "W_max_um": 120.08207273582916,
+          "D_um": 56.173945825649156,
+          "surface_intersections_y_um": [
+            -60.04099959723725,
+            60.04099959723725
+          ],
+          "surface_half_interval_y_um": [
+            0.0,
+            60.04099959723725
+          ],
+          "surface_melt_connected_to_centerline": true,
+          "profile_depth_um": [
+            447.5,
+            442.49999999999994,
+            437.5,
+            432.5,
+            427.5,
+            422.49999999999994,
+            417.5,
+            412.5,
+            407.5,
+            402.49999999999994,
+            397.5,
+            392.5,
+            387.5,
+            382.5,
+            377.5,
+            372.5,
+            367.5,
+            362.5,
+            357.49999999999994,
+            352.5,
+            347.5,
+            342.50000000000006,
+            337.5,
+            332.5,
+            327.5,
+            322.5,
+            317.49999999999994,
+            312.5,
+            307.5,
+            302.50000000000006,
+            297.5,
+            292.5,
+            287.5,
+            282.5,
+            277.49999999999994,
+            272.5,
+            267.5,
+            262.50000000000006,
+            257.5,
+            252.5,
+            247.5,
+            242.5,
+            237.5,
+            232.5,
+            227.5,
+            222.50000000000003,
+            217.5,
+            212.50000000000003,
+            207.5,
+            202.5,
+            197.50000000000003,
+            192.50000000000003,
+            187.5,
+            182.5,
+            177.50000000000003,
+            172.50000000000003,
+            167.5,
+            162.5,
+            157.50000000000003,
+            152.50000000000003,
+            147.5,
+            142.5,
+            137.50000000000003,
+            132.50000000000003,
+            127.50000000000001,
+            122.5,
+            117.50000000000004,
+            112.50000000000003,
+            107.50000000000001,
+            102.5,
+            97.50000000000004,
+            92.50000000000003,
+            87.50000000000001,
+            82.5,
+            77.50000000000004,
+            72.50000000000003,
+            67.50000000000001,
+            62.5,
+            57.50000000000004,
+            52.50000000000003,
+            47.500000000000014,
+            42.5,
+            37.50000000000004,
+            32.50000000000003,
+            27.500000000000018,
+            22.500000000000004,
+            17.500000000000046,
+            12.500000000000032,
+            7.5000000000000195,
+            2.5000000000000067,
+            0.0
+          ],
+          "profile_width_um": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            41.456119992488844,
+            63.226729453284484,
+            77.53305387702258,
+            88.62404239694277,
+            97.19721386333417,
+            104.27853474309656,
+            109.8807104675671,
+            113.92725370910364,
+            116.89289569995788,
+            119.03381395082832,
+            120.08207273582916,
+            120.0819991944745
+          ]
+        },
+        "contour_y_depth_um": [
+          [
+            -60.04099959723725,
+            0.0
+          ],
+          [
+            -60.04103636791458,
+            2.5000000000000067
+          ],
+          [
+            -59.51690697541416,
+            7.5000000000000195
+          ],
+          [
+            -58.44644784997894,
+            12.500000000000032
+          ],
+          [
+            -56.96362685455182,
+            17.500000000000046
+          ],
+          [
+            -54.94035523378355,
+            22.500000000000004
+          ],
+          [
+            -52.13926737154828,
+            27.500000000000018
+          ],
+          [
+            -48.598606931667085,
+            32.50000000000003
+          ],
+          [
+            -44.312021198471385,
+            37.50000000000004
+          ],
+          [
+            -38.76652693851129,
+            42.5
+          ],
+          [
+            -31.613364726642242,
+            47.500000000000014
+          ],
+          [
+            -20.728059996244422,
+            52.50000000000003
+          ],
+          [
+            -0.0,
+            56.173945825649156
+          ],
+          [
+            20.728059996244422,
+            52.50000000000003
+          ],
+          [
+            31.613364726642242,
+            47.500000000000014
+          ],
+          [
+            38.76652693851129,
+            42.5
+          ],
+          [
+            44.312021198471385,
+            37.50000000000004
+          ],
+          [
+            48.598606931667085,
+            32.50000000000003
+          ],
+          [
+            52.13926737154828,
+            27.500000000000018
+          ],
+          [
+            54.94035523378355,
+            22.500000000000004
+          ],
+          [
+            56.96362685455182,
+            17.500000000000046
+          ],
+          [
+            58.44644784997894,
+            12.500000000000032
+          ],
+          [
+            59.51690697541416,
+            7.5000000000000195
+          ],
+          [
+            60.04103636791458,
+            2.5000000000000067
+          ],
+          [
+            60.04099959723725,
+            0.0
+          ]
+        ],
+        "trace": {
+          "cell": 7358.357421875,
+          "surf": 8234.806640625,
+          "clamp": 0,
+          "seconds": 3.213318199850619
+        }
+      },
+      "evaluation_elapsed_seconds": 3.245876499917358,
+      "proposal": "composite_sobol_fallback"
+    },
+    {
+      "trial": 10,
+      "params": {
+        "eta": 0.33231949720531706,
+        "chi": 0.09763453425839544,
+        "H_um": 105.09620192081667,
+        "kappa_v": 2.480646163318306
+      },
+      "unit_parameters": [
+        0.16045642457902431,
+        0.05292726028710604,
+        0.09315187390893698,
+        0.9898137701675296
+      ],
+      "status": "complete",
+      "objectives": [
+        8.111482059696783,
+        48.37745081608684,
+        51.39363906826383
+      ],
+      "forward_observables": {
+        "W": 126.971554089911,
+        "D": 65.22509089387427,
+        "w25": 122.81733278986681,
+        "w50": 109.39883515408239,
+        "w75": 83.01902811327135,
+        "w90": 53.65179676470904,
+        "T_c": 4201.4384765625,
+        "T_s": 4365.47119140625
+      },
+      "invalid_penalty": null,
+      "result": {
+        "status": "complete",
+        "case_id": "P200_V800",
+        "source_model": "pure3_finite_depth_dual_channel_v2_final",
+        "depth_kernel": "taper_power",
+        "kernel_param": 1.5,
+        "r_surface_um": 28.9025,
+        "domain_um": [
+          1400.0,
+          200.0,
+          450.0
+        ],
+        "criterion": "solidus",
+        "criterion_T_K": 1878.15,
+        "params": {
+          "eta": 0.33231949720531706,
+          "chi": 0.09763453425839544,
+          "H_um": 105.09620192081667,
+          "kappa_v": 2.480646163318306
+        },
+        "surface_peak_flux_GW_m2": 4.945367608443356,
+        "volume_line_intensity_GW_s05_m2": 0.07535050260337794,
+        "W_pred_um": 126.971554089911,
+        "D_pred_um": 65.22509089387427,
+        "W_target_um": 138.18,
+        "D_target_um": 126.35,
+        "W_error_pct": -8.111482059696783,
+        "D_error_pct": -48.37745081608684,
+        "contour_profile_error_pct": 51.39363906826383,
+        "area_fill_sim": 0.7790019284546105,
+        "area_fill_target": 0.760366612244364,
+        "objectives": [
+          8.111482059696783,
+          48.37745081608684,
+          51.39363906826383
+        ],
+        "max_cell_T_K": 4201.4384765625,
+        "max_surface_T_K": 4365.47119140625,
+        "subsurface_inversion_K": -164.03271484375,
+        "guard_band_reached": false,
+        "best_section_um": 605.0,
+        "solve_time_s": 3.2094310999382287,
+        "solver_call_seconds": 3.2184335000347346,
+        "case_total_seconds": 3.221707899821922,
+        "profile": {
+          "W_surface_um": 126.971554089911,
+          "W_max_um": 126.971554089911,
+          "D_um": 65.22509089387427,
+          "surface_intersections_y_um": [
+            -63.4857770449555,
+            63.4857770449555
+          ],
+          "surface_half_interval_y_um": [
+            0.0,
+            63.4857770449555
+          ],
+          "surface_melt_connected_to_centerline": true,
+          "profile_depth_um": [
+            447.5,
+            442.49999999999994,
+            437.5,
+            432.5,
+            427.5,
+            422.49999999999994,
+            417.5,
+            412.5,
+            407.5,
+            402.49999999999994,
+            397.5,
+            392.5,
+            387.5,
+            382.5,
+            377.5,
+            372.5,
+            367.5,
+            362.5,
+            357.49999999999994,
+            352.5,
+            347.5,
+            342.50000000000006,
+            337.5,
+            332.5,
+            327.5,
+            322.5,
+            317.49999999999994,
+            312.5,
+            307.5,
+            302.50000000000006,
+            297.5,
+            292.5,
+            287.5,
+            282.5,
+            277.49999999999994,
+            272.5,
+            267.5,
+            262.50000000000006,
+            257.5,
+            252.5,
+            247.5,
+            242.5,
+            237.5,
+            232.5,
+            227.5,
+            222.50000000000003,
+            217.5,
+            212.50000000000003,
+            207.5,
+            202.5,
+            197.50000000000003,
+            192.50000000000003,
+            187.5,
+            182.5,
+            177.50000000000003,
+            172.50000000000003,
+            167.5,
+            162.5,
+            157.50000000000003,
+            152.50000000000003,
+            147.5,
+            142.5,
+            137.50000000000003,
+            132.50000000000003,
+            127.50000000000001,
+            122.5,
+            117.50000000000004,
+            112.50000000000003,
+            107.50000000000001,
+            102.5,
+            97.50000000000004,
+            92.50000000000003,
+            87.50000000000001,
+            82.5,
+            77.50000000000004,
+            72.50000000000003,
+            67.50000000000001,
+            62.5,
+            57.50000000000004,
+            52.50000000000003,
+            47.500000000000014,
+            42.5,
+            37.50000000000004,
+            32.50000000000003,
+            27.500000000000018,
+            22.500000000000004,
+            17.500000000000046,
+            12.500000000000032,
+            7.5000000000000195,
+            2.5000000000000067,
+            0.0
+          ],
+          "profile_width_um": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            35.957478409426194,
+            59.25530530690804,
+            74.81440876211418,
+            86.26959275103579,
+            95.60370675494678,
+            103.26966493132528,
+            109.53997410373083,
+            114.74148825140149,
+            118.9859140489089,
+            122.24668415809013,
+            124.63688099364697,
+            126.18430691556927,
+            126.97148528091948,
+            126.971554089911
+          ]
+        },
+        "contour_y_depth_um": [
+          [
+            -63.4857770449555,
+            0.0
+          ],
+          [
+            -63.48574264045974,
+            2.5000000000000067
+          ],
+          [
+            -63.09215345778463,
+            7.5000000000000195
+          ],
+          [
+            -62.318440496823484,
+            12.500000000000032
+          ],
+          [
+            -61.12334207904507,
+            17.500000000000046
+          ],
+          [
+            -59.49295702445445,
+            22.500000000000004
+          ],
+          [
+            -57.370744125700746,
+            27.500000000000018
+          ],
+          [
+            -54.769987051865414,
+            32.50000000000003
+          ],
+          [
+            -51.63483246566264,
+            37.50000000000004
+          ],
+          [
+            -47.80185337747339,
+            42.5
+          ],
+          [
+            -43.134796375517894,
+            47.500000000000014
+          ],
+          [
+            -37.40720438105709,
+            52.50000000000003
+          ],
+          [
+            -29.62765265345402,
+            57.50000000000004
+          ],
+          [
+            -17.978739204713097,
+            62.5
+          ],
+          [
+            -0.0,
+            65.22509089387427
+          ],
+          [
+            17.978739204713097,
+            62.5
+          ],
+          [
+            29.62765265345402,
+            57.50000000000004
+          ],
+          [
+            37.40720438105709,
+            52.50000000000003
+          ],
+          [
+            43.134796375517894,
+            47.500000000000014
+          ],
+          [
+            47.80185337747339,
+            42.5
+          ],
+          [
+            51.63483246566264,
+            37.50000000000004
+          ],
+          [
+            54.769987051865414,
+            32.50000000000003
+          ],
+          [
+            57.370744125700746,
+            27.500000000000018
+          ],
+          [
+            59.49295702445445,
+            22.500000000000004
+          ],
+          [
+            61.12334207904507,
+            17.500000000000046
+          ],
+          [
+            62.318440496823484,
+            12.500000000000032
+          ],
+          [
+            63.09215345778463,
+            7.5000000000000195
+          ],
+          [
+            63.48574264045974,
+            2.5000000000000067
+          ],
+          [
+            63.4857770449555,
+            0.0
+          ]
+        ],
+        "trace": {
+          "cell": 4201.4384765625,
+          "surf": 4365.47119140625,
+          "clamp": 0,
+          "seconds": 3.2184295000042766
+        }
+      },
+      "evaluation_elapsed_seconds": 3.2501810998655856,
+      "proposal": "composite_sobol_fallback"
+    },
+    {
+      "trial": 11,
+      "params": {
+        "eta": 0.2946125011762822,
+        "chi": 0.05,
+        "H_um": 120.0875020746723,
+        "kappa_v": 1.7466367771411497
+      },
+      "unit_parameters": [
+        0.10658928739468881,
+        0.0,
+        0.1708793595409981,
+        0.6034930406006052
+      ],
+      "status": "complete",
+      "objectives": [
+        23.67676342664077,
+        42.7797111902658,
+        56.52303689406816
+      ],
+      "forward_observables": {
+        "W": 105.46344829706779,
+        "D": 72.29783491109916,
+        "w25": 101.37561633639432,
+        "w50": 88.34818049717636,
+        "w75": 64.65256252127132,
+        "w90": 40.77562039844343,
+        "T_c": 3857.09765625,
+        "T_s": 3945.620361328125
+      },
+      "invalid_penalty": null,
+      "result": {
+        "status": "complete",
+        "case_id": "P200_V800",
+        "source_model": "pure3_finite_depth_dual_channel_v2_final",
+        "depth_kernel": "taper_power",
+        "kernel_param": 1.5,
+        "r_surface_um": 28.9025,
+        "domain_um": [
+          1400.0,
+          200.0,
+          450.0
+        ],
+        "criterion": "solidus",
+        "criterion_T_K": 1878.15,
+        "params": {
+          "eta": 0.2946125011762822,
+          "chi": 0.05,
+          "H_um": 120.0875020746723,
+          "kappa_v": 1.7466367771411497
+        },
+        "surface_peak_flux_GW_m2": 2.2452281280847957,
+        "volume_line_intensity_GW_s05_m2": 0.07334879141251235,
+        "W_pred_um": 105.46344829706779,
+        "D_pred_um": 72.29783491109916,
+        "W_target_um": 138.18,
+        "D_target_um": 126.35,
+        "W_error_pct": -23.67676342664077,
+        "D_error_pct": -42.7797111902658,
+        "contour_profile_error_pct": 56.52303689406816,
+        "area_fill_sim": 0.756840327417214,
+        "area_fill_target": 0.760366612244364,
+        "objectives": [
+          23.67676342664077,
+          42.7797111902658,
+          56.52303689406816
+        ],
+        "max_cell_T_K": 3857.09765625,
+        "max_surface_T_K": 3945.620361328125,
+        "subsurface_inversion_K": -88.522705078125,
+        "guard_band_reached": false,
+        "best_section_um": 705.0,
+        "solve_time_s": 3.2205348000861704,
+        "solver_call_seconds": 3.2226458999793977,
+        "case_total_seconds": 3.2261252999305725,
+        "profile": {
+          "W_surface_um": 105.46344829706779,
+          "W_max_um": 105.46344829706779,
+          "D_um": 72.29783491109916,
+          "surface_intersections_y_um": [
+            -52.73172414853389,
+            52.73172414853389
+          ],
+          "surface_half_interval_y_um": [
+            0.0,
+            52.73172414853389
+          ],
+          "surface_melt_connected_to_centerline": true,
+          "profile_depth_um": [
+            447.5,
+            442.49999999999994,
+            437.5,
+            432.5,
+            427.5,
+            422.49999999999994,
+            417.5,
+            412.5,
+            407.5,
+            402.49999999999994,
+            397.5,
+            392.5,
+            387.5,
+            382.5,
+            377.5,
+            372.5,
+            367.5,
+            362.5,
+            357.49999999999994,
+            352.5,
+            347.5,
+            342.50000000000006,
+            337.5,
+            332.5,
+            327.5,
+            322.5,
+            317.49999999999994,
+            312.5,
+            307.5,
+            302.50000000000006,
+            297.5,
+            292.5,
+            287.5,
+            282.5,
+            277.49999999999994,
+            272.5,
+            267.5,
+            262.50000000000006,
+            257.5,
+            252.5,
+            247.5,
+            242.5,
+            237.5,
+            232.5,
+            227.5,
+            222.50000000000003,
+            217.5,
+            212.50000000000003,
+            207.5,
+            202.5,
+            197.50000000000003,
+            192.50000000000003,
+            187.5,
+            182.5,
+            177.50000000000003,
+            172.50000000000003,
+            167.5,
+            162.5,
+            157.50000000000003,
+            152.50000000000003,
+            147.5,
+            142.5,
+            137.50000000000003,
+            132.50000000000003,
+            127.50000000000001,
+            122.5,
+            117.50000000000004,
+            112.50000000000003,
+            107.50000000000001,
+            102.5,
+            97.50000000000004,
+            92.50000000000003,
+            87.50000000000001,
+            82.5,
+            77.50000000000004,
+            72.50000000000003,
+            67.50000000000001,
+            62.5,
+            57.50000000000004,
+            52.50000000000003,
+            47.500000000000014,
+            42.5,
+            37.50000000000004,
+            32.50000000000003,
+            27.500000000000018,
+            22.500000000000004,
+            17.500000000000046,
+            12.500000000000032,
+            7.5000000000000195,
+            2.5000000000000067,
+            0.0
+          ],
+          "profile_width_um": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            33.97363523910747,
+            47.95827540634706,
+            58.86109458655561,
+            67.69864851209522,
+            75.32041337637091,
+            81.75046519499456,
+            87.0520779604039,
+            91.84861145902751,
+            95.71447424787281,
+            99.08893950177935,
+            101.67243911680518,
+            103.59386769829145,
+            104.83855233114232,
+            105.46335286356418,
+            105.46344829706779
+          ]
+        },
+        "contour_y_depth_um": [
+          [
+            -52.73172414853389,
+            0.0
+          ],
+          [
+            -52.73167643178209,
+            2.5000000000000067
+          ],
+          [
+            -52.41927616557116,
+            7.5000000000000195
+          ],
+          [
+            -51.796933849145724,
+            12.500000000000032
+          ],
+          [
+            -50.83621955840259,
+            17.500000000000046
+          ],
+          [
+            -49.544469750889675,
+            22.500000000000004
+          ],
+          [
+            -47.85723712393641,
+            27.500000000000018
+          ],
+          [
+            -45.924305729513755,
+            32.50000000000003
+          ],
+          [
+            -43.52603898020195,
+            37.50000000000004
+          ],
+          [
+            -40.87523259749728,
+            42.5
+          ],
+          [
+            -37.660206688185454,
+            47.500000000000014
+          ],
+          [
+            -33.84932425604761,
+            52.50000000000003
+          ],
+          [
+            -29.430547293277804,
+            57.50000000000004
+          ],
+          [
+            -23.97913770317353,
+            62.5
+          ],
+          [
+            -16.986817619553737,
+            67.50000000000001
+          ],
+          [
+            -0.0,
+            72.29783491109916
+          ],
+          [
+            16.986817619553737,
+            67.50000000000001
+          ],
+          [
+            23.97913770317353,
+            62.5
+          ],
+          [
+            29.430547293277804,
+            57.50000000000004
+          ],
+          [
+            33.84932425604761,
+            52.50000000000003
+          ],
+          [
+            37.660206688185454,
+            47.500000000000014
+          ],
+          [
+            40.87523259749728,
+            42.5
+          ],
+          [
+            43.52603898020195,
+            37.50000000000004
+          ],
+          [
+            45.924305729513755,
+            32.50000000000003
+          ],
+          [
+            47.85723712393641,
+            27.500000000000018
+          ],
+          [
+            49.544469750889675,
+            22.500000000000004
+          ],
+          [
+            50.83621955840259,
+            17.500000000000046
+          ],
+          [
+            51.796933849145724,
+            12.500000000000032
+          ],
+          [
+            52.41927616557116,
+            7.5000000000000195
+          ],
+          [
+            52.73167643178209,
+            2.5000000000000067
+          ],
+          [
+            52.73172414853389,
+            0.0
+          ]
+        ],
+        "trace": {
+          "cell": 3857.09765625,
+          "surf": 3945.620361328125,
+          "clamp": 0,
+          "seconds": 3.22264159983024
+        }
+      },
+      "evaluation_elapsed_seconds": 3.2547007999382913,
+      "proposal": "composite_iso_matern25_mcei",
+      "acquisition_value": 1.1029623568345859,
+      "predicted_mean_score": 10.83536233925685,
+      "predicted_W_um": 104.26431073590823,
+      "predicted_D_um": 64.47515417062884,
+      "predicted_T_cell_K": 4894.8858563164,
+      "predicted_T_surf_K": 5274.786092146182,
+      "valid_surrogate_points": 4
+    },
+    {
+      "trial": 12,
+      "params": {
+        "eta": 0.7793839175999164,
+        "chi": 0.5643865933641792,
+        "H_um": 119.75856938183307,
+        "kappa_v": 2.0317824756726623
+      },
+      "unit_parameters": [
+        0.7991198822855949,
+        0.5715406592935324,
+        0.16917389631271362,
+        0.7535697240382433
+      ],
+      "status": "failed",
+      "objectives": null,
+      "forward_observables": null,
+      "invalid_penalty": 1000000.0,
+      "result": {
+        "status": "failed",
+        "case_id": "P200_V800",
+        "params": {
+          "eta": 0.7793839175999164,
+          "chi": 0.5643865933641792,
+          "H_um": 119.75856938183307,
+          "kappa_v": 2.0317824756726623
+        },
+        "error_type": "ThermalSimulationInvalid",
+        "error": "thermal simulation invalid: enthalpy_above_table",
+        "solver_call_seconds": 3.228429399896413,
+        "case_total_seconds": 3.2294317001942545,
+        "trace": {
+          "diag": {
+            "numerically_valid": false,
+            "first_violation": {
+              "kind": "enthalpy_above_table",
+              "rk_evaluation": "predictor",
+              "global_substep_1based": 56,
+              "macro_step_1based": 7,
+              "evaluation_time_s": 7e-06,
+              "cell_index_0based": [
+                40,
+                0,
+                89
+              ],
+              "cell_center_xyz_um": [
+                202.5,
+                2.5,
+                447.5
+              ],
+              "depth_below_top_um": 2.5,
+              "ordering": "Earliest discrete RK evaluation; ties resolve by lowest cell index then category. Not an exact continuous crossing time."
+            },
+            "table_coverage": {
+              "enthalpy_temperature_K": [
+                250.0,
+                8000.0
+              ],
+              "enthalpy_J_m3": [
+                -119535979.83938777,
+                28318895797.802727
+              ],
+              "conductivity_lookup_temperature_K": [
+                250.0,
+                8000.0
+              ],
+              "material_cp_nodes_K": [
+                293.15,
+                8000.0
+              ],
+              "material_k_nodes_K": [
+                293.15,
+                8000.0
+              ],
+              "evaporation_temperature_K": null,
+              "material_extrapolation": "Existing endpoint-hold law; ranges are reported, not silently extended."
+            },
+            "max_surface_T_K": 9601.0869140625,
+            "surface_peak_scope": "All top faces sampled at completed macro steps, using the same boundary reconstruction as the solver.",
+            "physical_temperature_validation_established": false,
+            "clamped_fields_usable": false,
+            "solve_time_until_rejection_s": 3.2279938000719994
+          },
+          "surf": 9601.0869140625,
+          "cell": 8000.0,
+          "clamp": 796695,
+          "seconds": 3.2284206999465823
+        }
+      },
+      "evaluation_elapsed_seconds": 3.2584840001072735,
+      "proposal": "composite_iso_matern25_mcei",
+      "acquisition_value": 0.6352036992718119,
+      "predicted_mean_score": 10.39733002719393,
+      "predicted_W_um": 122.28956736393215,
+      "predicted_D_um": 66.02900592383402,
+      "predicted_T_cell_K": 5635.245835916207,
+      "predicted_T_surf_K": 6100.513905223905,
+      "valid_surrogate_points": 5
+    },
+    {
+      "trial": 13,
+      "params": {
+        "eta": 0.7975470580905676,
+        "chi": 0.21971486099064347,
+        "H_um": 100.22823346843012,
+        "kappa_v": 2.3885201551951467
+      },
+      "unit_parameters": [
+        0.825067225843668,
+        0.18857206776738167,
+        0.06791223865002394,
+        0.9413263974711299
+      ],
+      "status": "failed",
+      "objectives": null,
+      "forward_observables": null,
+      "invalid_penalty": 1000000.0,
+      "result": {
+        "status": "failed",
+        "case_id": "P200_V800",
+        "params": {
+          "eta": 0.7975470580905676,
+          "chi": 0.21971486099064347,
+          "H_um": 100.22823346843012,
+          "kappa_v": 2.3885201551951467
+        },
+        "error_type": "ThermalSimulationInvalid",
+        "error": "thermal simulation invalid: enthalpy_above_table",
+        "solver_call_seconds": 3.226729500107467,
+        "case_total_seconds": 3.227730399928987,
+        "trace": {
+          "diag": {
+            "numerically_valid": false,
+            "first_violation": {
+              "kind": "enthalpy_above_table",
+              "rk_evaluation": "predictor",
+              "global_substep_1based": 406,
+              "macro_step_1based": 51,
+              "evaluation_time_s": 5.075e-05,
+              "cell_index_0based": [
+                47,
+                0,
+                89
+              ],
+              "cell_center_xyz_um": [
+                237.49999999999997,
+                2.5,
+                447.5
+              ],
+              "depth_below_top_um": 2.5,
+              "ordering": "Earliest discrete RK evaluation; ties resolve by lowest cell index then category. Not an exact continuous crossing time."
+            },
+            "table_coverage": {
+              "enthalpy_temperature_K": [
+                250.0,
+                8000.0
+              ],
+              "enthalpy_J_m3": [
+                -119535979.83938777,
+                28318895797.802727
+              ],
+              "conductivity_lookup_temperature_K": [
+                250.0,
+                8000.0
+              ],
+              "material_cp_nodes_K": [
+                293.15,
+                8000.0
+              ],
+              "material_k_nodes_K": [
+                293.15,
+                8000.0
+              ],
+              "evaporation_temperature_K": null,
+              "material_extrapolation": "Existing endpoint-hold law; ranges are reported, not silently extended."
+            },
+            "max_surface_T_K": 8660.92578125,
+            "surface_peak_scope": "All top faces sampled at completed macro steps, using the same boundary reconstruction as the solver.",
+            "physical_temperature_validation_established": false,
+            "clamped_fields_usable": false,
+            "solve_time_until_rejection_s": 3.226299500092864
+          },
+          "surf": 8660.92578125,
+          "cell": 8000.0,
+          "clamp": 211828,
+          "seconds": 3.2267205000389367
+        }
+      },
+      "evaluation_elapsed_seconds": 3.2571471999399364,
+      "proposal": "composite_iso_matern25_mcei",
+      "acquisition_value": 0.6087455994453631,
+      "predicted_mean_score": 10.36511375572618,
+      "predicted_W_um": 125.94123123846305,
+      "predicted_D_um": 66.02900178469494,
+      "predicted_T_cell_K": 4629.570580209983,
+      "predicted_T_surf_K": 4901.395696764048,
+      "valid_surrogate_points": 5
+    },
+    {
+      "trial": 14,
+      "params": {
+        "eta": 0.8303008534759283,
+        "chi": 0.4322683508507907,
+        "H_um": 96.23088835214264,
+        "kappa_v": 2.4118846937082705
+      },
+      "unit_parameters": [
+        0.871858362108469,
+        0.42474261205643415,
+        0.047186645679175854,
+        0.953623523004353
+      ],
+      "status": "failed",
+      "objectives": null,
+      "forward_observables": null,
+      "invalid_penalty": 1000000.0,
+      "result": {
+        "status": "failed",
+        "case_id": "P200_V800",
+        "params": {
+          "eta": 0.8303008534759283,
+          "chi": 0.4322683508507907,
+          "H_um": 96.23088835214264,
+          "kappa_v": 2.4118846937082705
+        },
+        "error_type": "ThermalSimulationInvalid",
+        "error": "thermal simulation invalid: enthalpy_above_table",
+        "solver_call_seconds": 3.2211044998839498,
+        "case_total_seconds": 3.2221304001286626,
+        "trace": {
+          "diag": {
+            "numerically_valid": false,
+            "first_violation": {
+              "kind": "enthalpy_above_table",
+              "rk_evaluation": "predictor",
+              "global_substep_1based": 83,
+              "macro_step_1based": 11,
+              "evaluation_time_s": 1.0375e-05,
+              "cell_index_0based": [
+                41,
+                0,
+                89
+              ],
+              "cell_center_xyz_um": [
+                207.49999999999997,
+                2.5,
+                447.5
+              ],
+              "depth_below_top_um": 2.5,
+              "ordering": "Earliest discrete RK evaluation; ties resolve by lowest cell index then category. Not an exact continuous crossing time."
+            },
+            "table_coverage": {
+              "enthalpy_temperature_K": [
+                250.0,
+                8000.0
+              ],
+              "enthalpy_J_m3": [
+                -119535979.83938777,
+                28318895797.802727
+              ],
+              "conductivity_lookup_temperature_K": [
+                250.0,
+                8000.0
+              ],
+              "material_cp_nodes_K": [
+                293.15,
+                8000.0
+              ],
+              "material_k_nodes_K": [
+                293.15,
+                8000.0
+              ],
+              "evaporation_temperature_K": null,
+              "material_extrapolation": "Existing endpoint-hold law; ranges are reported, not silently extended."
+            },
+            "max_surface_T_K": 9316.4677734375,
+            "surface_peak_scope": "All top faces sampled at completed macro steps, using the same boundary reconstruction as the solver.",
+            "physical_temperature_validation_established": false,
+            "clamped_fields_usable": false,
+            "solve_time_until_rejection_s": 3.2206860000733286
+          },
+          "surf": 9316.4677734375,
+          "cell": 8000.0,
+          "clamp": 724058,
+          "seconds": 3.2210958001669496
+        }
+      },
+      "evaluation_elapsed_seconds": 3.2511600002180785,
+      "proposal": "composite_iso_matern25_mcei",
+      "acquisition_value": 0.6902090011968879,
+      "predicted_mean_score": 10.33779770424583,
+      "predicted_W_um": 128.28983350364769,
+      "predicted_D_um": 66.02901137623746,
+      "predicted_T_cell_K": 5256.811767859431,
+      "predicted_T_surf_K": 5634.606434430472,
+      "valid_surrogate_points": 5
+    },
+    {
+      "trial": 15,
+      "params": {
+        "eta": 0.8336081421747804,
+        "chi": 0.23867706703022123,
+        "H_um": 107.59404092814773,
+        "kappa_v": 1.8657500011846424
+      },
+      "unit_parameters": [
+        0.8765830602496862,
+        0.2096411855891347,
+        0.10610276833176613,
+        0.6661842111498117
+      ],
+      "status": "failed",
+      "objectives": null,
+      "forward_observables": null,
+      "invalid_penalty": 1000000.0,
+      "result": {
+        "status": "failed",
+        "case_id": "P200_V800",
+        "params": {
+          "eta": 0.8336081421747804,
+          "chi": 0.23867706703022123,
+          "H_um": 107.59404092814773,
+          "kappa_v": 1.8657500011846424
+        },
+        "error_type": "ThermalSimulationInvalid",
+        "error": "thermal simulation invalid: enthalpy_above_table",
+        "solver_call_seconds": 3.2163348000030965,
+        "case_total_seconds": 3.2173059000633657,
+        "trace": {
+          "diag": {
+            "numerically_valid": false,
+            "first_violation": {
+              "kind": "enthalpy_above_table",
+              "rk_evaluation": "predictor",
+              "global_substep_1based": 231,
+              "macro_step_1based": 29,
+              "evaluation_time_s": 2.8874999999999997e-05,
+              "cell_index_0based": [
+                43,
+                0,
+                89
+              ],
+              "cell_center_xyz_um": [
+                217.49999999999997,
+                2.5,
+                447.5
+              ],
+              "depth_below_top_um": 2.5,
+              "ordering": "Earliest discrete RK evaluation; ties resolve by lowest cell index then category. Not an exact continuous crossing time."
+            },
+            "table_coverage": {
+              "enthalpy_temperature_K": [
+                250.0,
+                8000.0
+              ],
+              "enthalpy_J_m3": [
+                -119535979.83938777,
+                28318895797.802727
+              ],
+              "conductivity_lookup_temperature_K": [
+                250.0,
+                8000.0
+              ],
+              "material_cp_nodes_K": [
+                293.15,
+                8000.0
+              ],
+              "material_k_nodes_K": [
+                293.15,
+                8000.0
+              ],
+              "evaporation_temperature_K": null,
+              "material_extrapolation": "Existing endpoint-hold law; ranges are reported, not silently extended."
+            },
+            "max_surface_T_K": 8752.7529296875,
+            "surface_peak_scope": "All top faces sampled at completed macro steps, using the same boundary reconstruction as the solver.",
+            "physical_temperature_validation_established": false,
+            "clamped_fields_usable": false,
+            "solve_time_until_rejection_s": 3.215895200148225
+          },
+          "surf": 8752.7529296875,
+          "cell": 8000.0,
+          "clamp": 420112,
+          "seconds": 3.2163261000532657
+        }
+      },
+      "evaluation_elapsed_seconds": 3.2448327001184225,
+      "proposal": "composite_iso_matern25_mcei",
+      "acquisition_value": 0.5978327758848616,
+      "predicted_mean_score": 10.454772565715372,
+      "predicted_W_um": 116.68656441534824,
+      "predicted_D_um": 66.02902317765393,
+      "predicted_T_cell_K": 4640.945722077824,
+      "predicted_T_surf_K": 4921.739407957401,
+      "valid_surrogate_points": 5
+    }
+  ],
+  "pareto_indices": [
+    8,
+    10,
+    11
+  ],
+  "best_index": 11,
+  "best_joint_score": 8.55594223805316,
+  "first_all_threshold_hit_attempt": null,
+  "early_stopped": false,
+  "best": {
+    "trial": 11,
+    "params": {
+      "eta": 0.2946125011762822,
+      "chi": 0.05,
+      "H_um": 120.0875020746723,
+      "kappa_v": 1.7466367771411497
+    },
+    "unit_parameters": [
+      0.10658928739468881,
+      0.0,
+      0.1708793595409981,
+      0.6034930406006052
+    ],
+    "status": "complete",
+    "objectives": [
+      23.67676342664077,
+      42.7797111902658,
+      56.52303689406816
+    ],
+    "forward_observables": {
+      "W": 105.46344829706779,
+      "D": 72.29783491109916,
+      "w25": 101.37561633639432,
+      "w50": 88.34818049717636,
+      "w75": 64.65256252127132,
+      "w90": 40.77562039844343,
+      "T_c": 3857.09765625,
+      "T_s": 3945.620361328125
+    },
+    "invalid_penalty": null,
+    "result": {
+      "status": "complete",
+      "case_id": "P200_V800",
+      "source_model": "pure3_finite_depth_dual_channel_v2_final",
+      "depth_kernel": "taper_power",
+      "kernel_param": 1.5,
+      "r_surface_um": 28.9025,
+      "domain_um": [
+        1400.0,
+        200.0,
+        450.0
+      ],
+      "criterion": "solidus",
+      "criterion_T_K": 1878.15,
+      "params": {
+        "eta": 0.2946125011762822,
+        "chi": 0.05,
+        "H_um": 120.0875020746723,
+        "kappa_v": 1.7466367771411497
+      },
+      "surface_peak_flux_GW_m2": 2.2452281280847957,
+      "volume_line_intensity_GW_s05_m2": 0.07334879141251235,
+      "W_pred_um": 105.46344829706779,
+      "D_pred_um": 72.29783491109916,
+      "W_target_um": 138.18,
+      "D_target_um": 126.35,
+      "W_error_pct": -23.67676342664077,
+      "D_error_pct": -42.7797111902658,
+      "contour_profile_error_pct": 56.52303689406816,
+      "area_fill_sim": 0.756840327417214,
+      "area_fill_target": 0.760366612244364,
+      "objectives": [
+        23.67676342664077,
+        42.7797111902658,
+        56.52303689406816
+      ],
+      "max_cell_T_K": 3857.09765625,
+      "max_surface_T_K": 3945.620361328125,
+      "subsurface_inversion_K": -88.522705078125,
+      "guard_band_reached": false,
+      "best_section_um": 705.0,
+      "solve_time_s": 3.2205348000861704,
+      "solver_call_seconds": 3.2226458999793977,
+      "case_total_seconds": 3.2261252999305725,
+      "profile": {
+        "W_surface_um": 105.46344829706779,
+        "W_max_um": 105.46344829706779,
+        "D_um": 72.29783491109916,
+        "surface_intersections_y_um": [
+          -52.73172414853389,
+          52.73172414853389
+        ],
+        "surface_half_interval_y_um": [
+          0.0,
+          52.73172414853389
+        ],
+        "surface_melt_connected_to_centerline": true,
+        "profile_depth_um": [
+          447.5,
+          442.49999999999994,
+          437.5,
+          432.5,
+          427.5,
+          422.49999999999994,
+          417.5,
+          412.5,
+          407.5,
+          402.49999999999994,
+          397.5,
+          392.5,
+          387.5,
+          382.5,
+          377.5,
+          372.5,
+          367.5,
+          362.5,
+          357.49999999999994,
+          352.5,
+          347.5,
+          342.50000000000006,
+          337.5,
+          332.5,
+          327.5,
+          322.5,
+          317.49999999999994,
+          312.5,
+          307.5,
+          302.50000000000006,
+          297.5,
+          292.5,
+          287.5,
+          282.5,
+          277.49999999999994,
+          272.5,
+          267.5,
+          262.50000000000006,
+          257.5,
+          252.5,
+          247.5,
+          242.5,
+          237.5,
+          232.5,
+          227.5,
+          222.50000000000003,
+          217.5,
+          212.50000000000003,
+          207.5,
+          202.5,
+          197.50000000000003,
+          192.50000000000003,
+          187.5,
+          182.5,
+          177.50000000000003,
+          172.50000000000003,
+          167.5,
+          162.5,
+          157.50000000000003,
+          152.50000000000003,
+          147.5,
+          142.5,
+          137.50000000000003,
+          132.50000000000003,
+          127.50000000000001,
+          122.5,
+          117.50000000000004,
+          112.50000000000003,
+          107.50000000000001,
+          102.5,
+          97.50000000000004,
+          92.50000000000003,
+          87.50000000000001,
+          82.5,
+          77.50000000000004,
+          72.50000000000003,
+          67.50000000000001,
+          62.5,
+          57.50000000000004,
+          52.50000000000003,
+          47.500000000000014,
+          42.5,
+          37.50000000000004,
+          32.50000000000003,
+          27.500000000000018,
+          22.500000000000004,
+          17.500000000000046,
+          12.500000000000032,
+          7.5000000000000195,
+          2.5000000000000067,
+          0.0
+        ],
+        "profile_width_um": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          33.97363523910747,
+          47.95827540634706,
+          58.86109458655561,
+          67.69864851209522,
+          75.32041337637091,
+          81.75046519499456,
+          87.0520779604039,
+          91.84861145902751,
+          95.71447424787281,
+          99.08893950177935,
+          101.67243911680518,
+          103.59386769829145,
+          104.83855233114232,
+          105.46335286356418,
+          105.46344829706779
+        ]
+      },
+      "contour_y_depth_um": [
+        [
+          -52.73172414853389,
+          0.0
+        ],
+        [
+          -52.73167643178209,
+          2.5000000000000067
+        ],
+        [
+          -52.41927616557116,
+          7.5000000000000195
+        ],
+        [
+          -51.796933849145724,
+          12.500000000000032
+        ],
+        [
+          -50.83621955840259,
+          17.500000000000046
+        ],
+        [
+          -49.544469750889675,
+          22.500000000000004
+        ],
+        [
+          -47.85723712393641,
+          27.500000000000018
+        ],
+        [
+          -45.924305729513755,
+          32.50000000000003
+        ],
+        [
+          -43.52603898020195,
+          37.50000000000004
+        ],
+        [
+          -40.87523259749728,
+          42.5
+        ],
+        [
+          -37.660206688185454,
+          47.500000000000014
+        ],
+        [
+          -33.84932425604761,
+          52.50000000000003
+        ],
+        [
+          -29.430547293277804,
+          57.50000000000004
+        ],
+        [
+          -23.97913770317353,
+          62.5
+        ],
+        [
+          -16.986817619553737,
+          67.50000000000001
+        ],
+        [
+          -0.0,
+          72.29783491109916
+        ],
+        [
+          16.986817619553737,
+          67.50000000000001
+        ],
+        [
+          23.97913770317353,
+          62.5
+        ],
+        [
+          29.430547293277804,
+          57.50000000000004
+        ],
+        [
+          33.84932425604761,
+          52.50000000000003
+        ],
+        [
+          37.660206688185454,
+          47.500000000000014
+        ],
+        [
+          40.87523259749728,
+          42.5
+        ],
+        [
+          43.52603898020195,
+          37.50000000000004
+        ],
+        [
+          45.924305729513755,
+          32.50000000000003
+        ],
+        [
+          47.85723712393641,
+          27.500000000000018
+        ],
+        [
+          49.544469750889675,
+          22.500000000000004
+        ],
+        [
+          50.83621955840259,
+          17.500000000000046
+        ],
+        [
+          51.796933849145724,
+          12.500000000000032
+        ],
+        [
+          52.41927616557116,
+          7.5000000000000195
+        ],
+        [
+          52.73167643178209,
+          2.5000000000000067
+        ],
+        [
+          52.73172414853389,
+          0.0
+        ]
+      ],
+      "trace": {
+        "cell": 3857.09765625,
+        "surf": 3945.620361328125,
+        "clamp": 0,
+        "seconds": 3.22264159983024
+      }
+    },
+    "evaluation_elapsed_seconds": 3.2547007999382913,
+    "proposal": "composite_iso_matern25_mcei",
+    "acquisition_value": 1.1029623568345859,
+    "predicted_mean_score": 10.83536233925685,
+    "predicted_W_um": 104.26431073590823,
+    "predicted_D_um": 64.47515417062884,
+    "predicted_T_cell_K": 4894.8858563164,
+    "predicted_T_surf_K": 5274.786092146182,
+    "valid_surrogate_points": 4
+  },
+  "n_evaluations": 16,
+  "n_success": 5,
+  "n_failed": 11,
+  "budget": {
+    "n_budget": 16,
+    "n_initial": 8,
+    "n_bo_max": 8,
+    "early_stop_score": 0.7
+  },
+  "seed": 1701,
+  "elapsed_total_seconds": 52.33831020002253
+}

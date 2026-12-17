@@ -1,0 +1,94 @@
+{
+  "task": "Holdout-14 3D length/GR consistency and M4-v2 local FVM Jacobian",
+  "input_zip": ".\\1105\\PDF重要\\codex_holdout14_3d_uq_pack.zip",
+  "input_zip_sha256": "874523adc03f55fbe1dc6784170e82d22f89c9d51d863a15c51c3cf72c0d0f15",
+  "authorized_case_count": 14,
+  "task_a_rows_expected": 28,
+  "task_b_rows_expected": 56,
+  "solver_source": "Solver_runner/Solver/warp_solver.py (unchanged)",
+  "thermal_card": ".\\Solver_runner\\Solver\\data\\production_materials.json",
+  "evaporation_card": ".\\Solver_runner\\Solver\\data\\tc4_evaporation_extrapolated_8000K.json",
+  "evaporation_branch": "janaf_nasa",
+  "evaporation_sha256": "251eb226ff4a8a8c0174c6f0d61068c66a6806582ea1ce55193228adffd70e06",
+  "grid_um": 5.0,
+  "domain_um": [
+    1400.0,
+    200.0,
+    400.0
+  ],
+  "half_domain_y_mirrored_for_3d_postprocess": true,
+  "dt_us": 1.0,
+  "substeps": 8,
+  "solidus_K": 1878.15,
+  "liquidus_K": 1928.15,
+  "surface_radius_um": 28.9025,
+  "radius_convention": "measured 1/e^2 intensity radius",
+  "depth_kernel": "taper_power",
+  "taper_power": 1.5,
+  "3d_snapshot_definition": "transient full-field snapshots near 40% and 60% scan progress; their mean is a two-snapshot mid-track diagnostic, not a demonstrated steady state; pairwise L and G differences are retained; no added post-scan cooling",
+  "W_pred_D_pred_definition": "Stage-34 cross-section temporal peaks at section distances 505, 605, 705 um, maximum-depth section; solidus interpolation; preserves existing prediction convention",
+  "jacobian_definition": "one-sided forward finite differences using the supplied +2% eta, +0.02 chi, +3% H, +3% kappa_v perturbations",
+  "uq_propagation": "local linear diagonal approximation from marginal GP95 intervals: sigma=(hi-lo)/3.92, assumes parameter independence; no joint covariance supplied, so not a validated joint 95% interval",
+  "dataset_scope": "Only the 14 cases in the supplied Holdout-14 zip and their matching target rows from data-pure/splits/holdout_14.csv",
+  "started_utc": "2026-11-24T16:30:33Z",
+  "finished_utc": "2026-11-24T16:30:33Z",
+  "task_a_sum_per_run_wall_time_s": 47.648495400557294,
+  "task_a_success_count": 28,
+  "task_a_failure_count": 0,
+  "task_b_sum_per_run_wall_time_s": 94.73574019945227,
+  "task_b_success_count": 56,
+  "task_b_failure_count": 0,
+  "sum_per_run_wall_time_s": 142.38423560000956,
+  "task_a_csv_rows": 28,
+  "task_b_csv_rows": 56,
+  "task_b_uq_summary_csv_rows": 14,
+  "uq_warning": "The diagonal propagation is an approximation based solely on marginal GP intervals. It is not a validated joint 95% uncertainty interval without the joint parameter covariance.",
+  "3d_snapshot_pairwise_delta_pct": {
+    "quasi_steady_delta_L_pct": {
+      "median": 23.463687150837988,
+      "max": 35.175879396984925,
+      "interpretation": "large differences show mid-track indicators are not demonstrated steady-state values"
+    },
+    "quasi_steady_delta_G_pct": {
+      "median": 48.05128904128294,
+      "max": 56.4529454054844,
+      "interpretation": "large differences show mid-track indicators are not demonstrated steady-state values"
+    }
+  },
+  "3d_metrics_summary": {
+    "L_liq_um": {
+      "median": 447.5,
+      "min": 165.0,
+      "max": 502.5
+    },
+    "L_sol_um": {
+      "median": 486.25,
+      "min": 220.0,
+      "max": 512.5
+    },
+    "G_median_K_m": {
+      "median": 13162773.0,
+      "min": 8303845.25,
+      "max": 17439368.0
+    },
+    "R_median_m_s": {
+      "median": 0.23356349393725395,
+      "min": 0.1603296846151352,
+      "max": 0.3011561334133148
+    },
+    "Tdot_median_K_s": {
+      "median": 2735073.1875,
+      "min": 1606120.6875,
+      "max": 4251147.5
+    }
+  },
+  "validation": {
+    "task_a_rows": 28,
+    "task_a_unique_model_case_pairs": 28,
+    "task_a_failures": 0,
+    "task_b_rows": 56,
+    "task_b_unique_case_param_pairs": 56,
+    "task_b_failures": 0,
+    "uq_summary_rows": 14
+  }
+}

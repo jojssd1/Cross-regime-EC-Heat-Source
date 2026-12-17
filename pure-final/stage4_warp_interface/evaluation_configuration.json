@@ -1,0 +1,40 @@
+{
+  "configuration_id": "geometry_checked_5um_1us_8substeps_20261117",
+  "status": "qualified_for_three_representative_training_seeds",
+  "material_profile": "tc4_production_8000K_20261117",
+  "grid_um": 5.0,
+  "domain_um": [
+    1400.0,
+    200.0,
+    800.0
+  ],
+  "half_y": true,
+  "start_x_um": 200.0,
+  "section_distances_um": [
+    505.0,
+    605.0,
+    705.0
+  ],
+  "scan_length_um": 1000.0,
+  "dt_us": 1.0,
+  "substeps": 8,
+  "dtype": "float32",
+  "temperature_diagnostics": true,
+  "energy_diagnostics": false,
+  "qualification_cases": [
+    "P50_V2000",
+    "P200_V1700",
+    "P500_V2600"
+  ],
+  "shared_kappa_in_checks": 1.65,
+  "qualification_scope": "Three PV-only seed cases; not a guarantee for all candidate parameters",
+  "qualification_report": "pure-final/stage14_geometry_readiness/report.html",
+  "geometry_acceptance_gates": {
+    "W_relative_max": 0.03,
+    "D_relative_max": 0.03,
+    "W_absolute_max_um": 2.0,
+    "D_absolute_max_um": 2.0,
+    "contour_halfwidth_rms_max_um": 2.0,
+    "rule": "All five conditions must pass on every section of every case; reference is the refined result; tolerance is an engineering choice, not a literature standard."
+  }
+}
